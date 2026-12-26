@@ -1,12 +1,17 @@
+<h1 align="center">📋</h1>
+<p align="center"><strong>Copy the AdBlock subscription URL</strong></p>
+
+```text
+https://raw.githubusercontent.com/MandemSec/PersianBlocker-AdBlock/master/PersianBlocker-AdBlock.txt
+```
+
 # PersianBlocker for AdBlock
 
 Convert the [PersianBlocker](https://github.com/PersianBlocker/PersianBlocker) filter list for AdBlock.
 
 ## AdBlock filter list
 
-To subscribe in the AdBlock desktop extension, open **Settings → Filter Lists → Custom Filter Lists**. Paste this raw URL into the URL field and click **Subscribe**.
-
-    https://raw.githubusercontent.com/MandemSec/PersianBlocker-AdBlock/master/PersianBlocker-AdBlock.txt
+To subscribe in the AdBlock desktop extension, open **Settings → Filter Lists → Custom Filter Lists**. Paste the URL above into the URL field and click **Subscribe**.
 
 AdBlock checks subscribed lists for updates automatically. Filters you pasted manually remain separate.
 
