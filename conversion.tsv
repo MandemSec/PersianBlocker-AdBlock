@@ -1,0 +1,846 @@
+Source	Reason	Original rule
+PersianBlocker-Deprecated.txt:18	scriptlet or HTML filtering	artmusics.top,musicpars3.ir,musicguitars.ir,subf2m.ir,zeemusic.ir,najiremix.ir,musichi.ir,likeemusic.ir,appiroid.ir,androidtime.com##+js(nowoif)
+PersianBlocker-Deprecated.txt:35	strict3p	||websocket.*/?u=*&s=$websocket,1p,strict3p
+PersianBlocker-Deprecated.txt:153	scriptlet or HTML filtering	blog.ir##+js(set, constant.copyText, '')
+PersianBlocker-Deprecated.txt:161	extended selector or action	blogsazan.com##.blog_center_bar > .main_title:has-text(مطالب پیشنهادی)
+PersianBlocker-Deprecated.txt:162	extended selector or action	blogsazan.com##.blog_right_bar > .main_title:has-text(آخرین مطالب مجله)
+PersianBlocker-Deprecated.txt:163	extended selector or action	blogsazan.com##.blog_right_bar > .main_title:has-text(آخرین مطالب مجله) + .main_content_free
+PersianBlocker-Deprecated.txt:166	extended selector or action	blogsazan.com##.main_content[style="border-radius:10px;"] > div[style="padding: 10px; text-align:center; font-size:13px;"] > a:upward(.main_content)
+PersianBlocker-Deprecated.txt:168	extended selector or action	eramblog.com##div#macy-container > article:has(> div.articlebox > div.icons:has-text(تبلیغات)):remove()
+PersianBlocker-Deprecated.txt:171	extended selector or action	eramblog.com##div.main_title:has(> span:has-text(مطالب پیشنهادی از سراسر وب))
+PersianBlocker-Deprecated.txt:217	scriptlet or HTML filtering	trustseal.enamad.ir##^responseheader(set-cookie)
+PersianBlocker-Deprecated.txt:226	doc	||c.filimium.com/meta/affiliate$doc
+PersianBlocker-Deprecated.txt:325	partial (resource blocking only)	||10.10.34.$all
+PersianBlocker-Deprecated.txt:346	doc	^utm_source=rokhdad^$doc,removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:374	scriptlet or HTML filtering	logo.samandehi.ir##^responseheader(set-cookie)
+PersianBlocker-Deprecated.txt:392	scriptlet or HTML filtering	anaj.ir,salamatnews.com##+js(set, jscd, {})
+PersianBlocker-Deprecated.txt:393	scriptlet or HTML filtering	anaj.ir,salamatnews.com##+js(set, document.URL, undefined)
+PersianBlocker-Deprecated.txt:394	scriptlet or HTML filtering	anaj.ir,salamatnews.com##+js(set, document.referrer, undefined)
+PersianBlocker-Deprecated.txt:399	removeparam	||tamasha.com/embed^$3p,removeparam=vastUrl
+PersianBlocker-Deprecated.txt:568	scriptlet or HTML filtering	anesthesianotes.ir##^script[id^="wpcp_"]
+PersianBlocker-Deprecated.txt:569	extended selector or action	anesthesianotes.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlocker-Deprecated.txt:570	scriptlet or HTML filtering	anesthesianotes.ir##^style:has-text(@media print)
+PersianBlocker-Deprecated.txt:572	scriptlet or HTML filtering	anesthesianotes.ir##+js(aopr, nocontext)
+PersianBlocker-Deprecated.txt:573	scriptlet or HTML filtering	anesthesianotes.ir##+js(acis, disableSelection, reEnable)
+PersianBlocker-Deprecated.txt:574	extended selector or action	anesthesianotes.ir##style:has-text(@media print):remove()
+PersianBlocker-Deprecated.txt:577	scriptlet or HTML filtering	autosafkar.com##+js(aeld, scroll, return"undefined")
+PersianBlocker-Deprecated.txt:588	scriptlet or HTML filtering	animelist.tv##+js(nano-sib, timeLeft, *, 0.02)
+PersianBlocker-Deprecated.txt:594	extended selector or action	alibaba.ir##div.loading-banner-modal.is-loading:remove()
+PersianBlocker-Deprecated.txt:606	removeparam	||arnr.ir^$removeparam=ref
+PersianBlocker-Deprecated.txt:608	extended selector or action	alfehrest.com##div.box > div.box_head:style(position: unset !important;)
+PersianBlocker-Deprecated.txt:609	extended selector or action	alfehrest.com##body:style(cursor: unset !important;)
+PersianBlocker-Deprecated.txt:612	strict3p	||ads.aftab.cc^$image,1p,strict3p
+PersianBlocker-Deprecated.txt:623	extended selector or action	appreview.ir##:not(:matches-path(/category/رپرتاژ-آگهی)) .archive-blog > article > figure > .entry-category:has-text(رپرتاژ آگهی):upward(article)
+PersianBlocker-Deprecated.txt:629	scriptlet or HTML filtering	ac.ir##+js(set, chromeOS, true)
+PersianBlocker-Deprecated.txt:633	extended selector or action	ac.ir##input[id="PreparePrint"]:watch-attr(disabled):remove-attr(disabled)
+PersianBlocker-Deprecated.txt:634	extended selector or action	ac.ir##body[style^="background-image: url(\"/_images/nonprintable.gif\")"]:style(background-image: unset !important;)
+PersianBlocker-Deprecated.txt:640	extended selector or action	anzalweb.ir##aside > div > span > a.ani[target="_blank"][title]:upward(div)
+PersianBlocker-Deprecated.txt:641	extended selector or action	anzalweb.ir##:not(:matches-path(/category/رپرتاژ/)) article > footer > span.post-meta-cat:has-text(رپرتاژ):upward(article)
+PersianBlocker-Deprecated.txt:648	scriptlet or HTML filtering	androidparsi.ir##^script:has-text(vc_url)
+PersianBlocker-Deprecated.txt:650	scriptlet or HTML filtering	androidparsi.ir##+js(acis, vc_url)
+PersianBlocker-Deprecated.txt:654	extended selector or action	avaz-kurd.ir##.page-body > .post:not(article) > .yn-bnr:empty:upward(.post)
+PersianBlocker-Deprecated.txt:655	extended selector or action	avaz-kurd.ir##.page-body > .post:not(article) > [id^="pos-article-"]:empty:upward(.post)
+PersianBlocker-Deprecated.txt:656	extended selector or action	avaz-kurd.ir##.sidebar-right > .box > .title:has-text(لینک های مفید):upward(.box)
+PersianBlocker-Deprecated.txt:663	extended selector or action	artmusics.top##aside.left > div.box > div.title:has-text(تبلیغات):upward(div.box)
+PersianBlocker-Deprecated.txt:665	extended selector or action	adanayi.ir,adanayi.blogfa.com##body *:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:678	badfilter	||abadis.ir/ajaxcmd/stat/$badfilter
+PersianBlocker-Deprecated.txt:684	extended selector or action	androidzoom.ir###sidebar .widget div[id^="kaprila_linktable"]:upward(.widget)
+PersianBlocker-Deprecated.txt:685	extended selector or action	androidzoom.ir###sidebar .widget a[href*="faradars.org"] > img[alt*="فرادرس"]:upward(.widget)
+PersianBlocker-Deprecated.txt:687	extended selector or action	androidzoom.ir##.content:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:691	extended selector or action	akharinnews.com##.yn-bnr:upward(.custom)
+PersianBlocker-Deprecated.txt:699	extended selector or action	asandl.com##.widget-asan > span > a:upward(.widget-asan)
+PersianBlocker-Deprecated.txt:708	extended selector or action	arga-mag.com##.menu_left-side-ads:upward(.boxsh)
+PersianBlocker-Deprecated.txt:709	extended selector or action	arga-mag.com##.menu_right-side-ads:upward(.boxsh)
+PersianBlocker-Deprecated.txt:710	extended selector or action	arga-mag.com###yektanet-pos-2:upward(.boxsh)
+PersianBlocker-Deprecated.txt:713	extended selector or action	arga-mag.com##.main:style(width: 74.3% !important;)
+PersianBlocker-Deprecated.txt:714	extended selector or action	arga-mag.com##.col-sm-push-2:style(right: unset !important;)
+PersianBlocker-Deprecated.txt:721	extended selector or action	amazing.ir##.widget > .widget-top:has-text(آگهی متنی):upward(.widget)
+PersianBlocker-Deprecated.txt:731	extended selector or action	alamto.com##.sidebar.col-4 > ul > li > h4:has-text(رپورتاژ آگهی):upward(li)
+PersianBlocker-Deprecated.txt:733	scriptlet or HTML filtering	androidgozar.com##+js(set, ShowPopUp, false)
+PersianBlocker-Deprecated.txt:735	extended selector or action	androidgozar.com##.post-sticky:upward(.row)
+PersianBlocker-Deprecated.txt:741	removeparam	||aparat.com^$xhr,removeparam=referer
+PersianBlocker-Deprecated.txt:742	extended selector or action	aparat.com##div.video-list:has(> div > div:has(span.ad:has-text(AD)))
+PersianBlocker-Deprecated.txt:757	extended selector or action	aftabir.com##.carousel-inner > .item > .row > .col-md-4 > article:has(a[href*="aftabir.com/reportages"]):upward(.col-md-4)
+PersianBlocker-Deprecated.txt:758	extended selector or action	aftabir.com##.carousel-inner > .item > .row > .col-md-8:has(article > a[href*="aftabir.com/news/view/"]):style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:759	extended selector or action	aftabir.com##.block > header > h2:has-text(/وبگردی|نیازمندی|رپرتاژ/):upward(.block)
+PersianBlocker-Deprecated.txt:795	extended selector or action	apktops.ir##.apktops-slider-section ul > li:not(:has(a[href="https://t.me/+UgVXT9YqXOs0MQTy"])):remove()
+PersianBlocker-Deprecated.txt:796	extended selector or action	apktops.ir##.spcontent:upward(.post)
+PersianBlocker-Deprecated.txt:797	extended selector or action	apktops.ir##.post-article > .content > .row .entry-content:has-text(اسپاتیفای پرمیوم از APKTOPS):upward(.post-article)
+PersianBlocker-Deprecated.txt:806	scriptlet or HTML filtering	behtaraneh.ir##+js(aeld, load, contextmenu)
+PersianBlocker-Deprecated.txt:807	scriptlet or HTML filtering	behtaraneh.ir##+js(remove-attr, onmousedown|onselectstart, body)
+PersianBlocker-Deprecated.txt:809	extended selector or action	babapart.com##body:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:811	scriptlet or HTML filtering	barcanews.org##+js(set, adsShow, true)
+PersianBlocker-Deprecated.txt:815	extended selector or action	binaopt.com##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:817	scriptlet or HTML filtering	bizma.ir##+js(aeld, /contextmenu|copy|cut/, return"undefined")
+PersianBlocker-Deprecated.txt:824	redirect	||khabarchin.basalam.com^$1p,redirect=noop.txt
+PersianBlocker-Deprecated.txt:827	to	/assets/images/*.gif^$image,1p,domain=com,to=/\x62\x69\x61\x75\x70\x6C\x6F\x61\x64\x2E\x63\x6F\x6D/
+PersianBlocker-Deprecated.txt:829	scriptlet or HTML filtering	app.blubank.com##+js(aeld, contextmenu, preventDefault)
+PersianBlocker-Deprecated.txt:830	extended selector or action	app.blubank.com##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:835	extended selector or action	bazimag.com###yt_spotlight3 .klatest-items-div > .modtitle:has-text(تبلیغات متنی):upward(.klatest-items-div)
+PersianBlocker-Deprecated.txt:838	extended selector or action	blogsazan.com###macy-container > article > .articlebox > a[href*="/blogsazan.com/mag/reportage"]:upward(article)
+PersianBlocker-Deprecated.txt:843	extended selector or action	bazdeh.org##.widget > .section-heading > .h-text:has-text(لینکستون):upward(.widget)
+PersianBlocker-Deprecated.txt:845	scriptlet or HTML filtering	bandmoviez.one##^script:has-text(protoUrl)
+PersianBlocker-Deprecated.txt:847	scriptlet or HTML filtering	bandmoviez.one##+js(acis, document.onclick, checkCookie)
+PersianBlocker-Deprecated.txt:860	extended selector or action	biainobokhor.ir##div.step:nth-of-type(3)::after:style(content: 'هشدار از طرف لیست PersianBlocker: با ثبت کردن این اطلاعات، این سایت می‌تواند آدرس خانه و همه اطلاعات شما که در حساب‌کاربری اسنپ‌فود ثبت شده است را مشاهده کند و یا حتی اقدام به تغییر اطلاعات و ثبت سفارش کند. از این سایت با ریسک خودتان استفاده کنید و بعد از اتمام بررسی، دکمه "خروج" در سایت اسنپ‌فود را زده تا Token شما لغو شده و دسترسی این سایت به حساب‌کاربری شما قطع شود.' !important; color: #E6000D !important; margin-top: 20px !important;)
+PersianBlocker-Deprecated.txt:881	extended selector or action	behmusic.com##body:style(cursor: revert !important;)
+PersianBlocker-Deprecated.txt:889	scriptlet or HTML filtering	binanews.ir##+js(set, openTelegram, noopFunc)
+PersianBlocker-Deprecated.txt:897	extended selector or action	bartarinha.ir##section.text_type_holder:has(> header.header_section > h4:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:968	extended selector or action	charbzaban.com##.widget:has(.widgettitle:has-text(/پیشنهاد|مفید/))
+PersianBlocker-Deprecated.txt:976	extended selector or action	chetor.com##.linkbox:upward(4)
+PersianBlocker-Deprecated.txt:989	scriptlet or HTML filtering	coffeeapps.ir##^script[id^="wpcp_"]
+PersianBlocker-Deprecated.txt:990	extended selector or action	coffeeapps.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlocker-Deprecated.txt:991	scriptlet or HTML filtering	coffeeapps.ir##^style:has-text(@media print)
+PersianBlocker-Deprecated.txt:993	scriptlet or HTML filtering	coffeeapps.ir##+js(aopr, nocontext)
+PersianBlocker-Deprecated.txt:994	scriptlet or HTML filtering	coffeeapps.ir##+js(acis, disableSelection, reEnable)
+PersianBlocker-Deprecated.txt:995	extended selector or action	coffeeapps.ir##style:has-text(@media print):remove()
+PersianBlocker-Deprecated.txt:999	extended selector or action	coffeeapps.ir###sidebar > .block > h5:has-text(لینک های متنی):upward(.block)
+PersianBlocker-Deprecated.txt:1043	extended selector or action	darkroid.ir##a.dl-btn:has(> span:has-text(ads))
+PersianBlocker-Deprecated.txt:1051	scriptlet or HTML filtering	delta3da.cam##+js(rmnt, script, document.oncontextmenu =)
+PersianBlocker-Deprecated.txt:1053	extended selector or action	delta3da.cam##body:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:1056	extended selector or action	didarnews.ir##div.col-2:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:1059	doc	^utm_source=dehlinks^$doc,removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:1064	scriptlet or HTML filtering	dailymobile.ir##^script:has-text(vc_url)
+PersianBlocker-Deprecated.txt:1066	scriptlet or HTML filtering	dailymobile.ir##+js(acis, vc_url)
+PersianBlocker-Deprecated.txt:1084	extended selector or action	dlrozaneh.ir##.linkbox > header:has-text(تبلیغات متنی):upward(.linkbox)
+PersianBlocker-Deprecated.txt:1090	extended selector or action	deltapayam.com##.bd-sidebar > div > .widget > .block-title:has-text(تبلیغات):upward(.widget)
+PersianBlocker-Deprecated.txt:1106	scriptlet or HTML filtering	1da.ir,1ea.ir,2ad.ir##+js(set, blurred, false)
+PersianBlocker-Deprecated.txt:1115	scriptlet or HTML filtering	themez.top##+js(set, blurred, false)
+PersianBlocker-Deprecated.txt:1130	extended selector or action	digiro.ir##.main-term-none > .listing > .type-post > .item-inner > .post-meta > .post-author-a > .author:has-text(واحد تبلیغات):upward(.type-post)
+PersianBlocker-Deprecated.txt:1131	extended selector or action	digiro.ir##.main-term-none > .listing > .type-post > .item-inner > .featured > .term-badges:has-text(رپورتاژ آگهی):upward(.type-post)
+PersianBlocker-Deprecated.txt:1175	extended selector or action	donya-e-eqtesad.com##.general-box:has(.box-header:has-text(وب گردی))
+PersianBlocker-Deprecated.txt:1182	extended selector or action	downloadsoftware.ir##:not(:matches-path(/رپورتاژ)) .art-post > .head-post > .cat-post:has-text(رپورتاژ):upward(.art-post)
+PersianBlocker-Deprecated.txt:1192	extended selector or action	downloadly.ir###kaprila_downloadly_ir_static-post:upward(.g-cols)
+PersianBlocker-Deprecated.txt:1193	extended selector or action	downloadly.ir###kaprila_downloadly_ir_top-side:upward(.g-cols)
+PersianBlocker-Deprecated.txt:1194	extended selector or action	downloadly.ir###kaprila_downloadly_ir_side-2:upward(.g-cols)
+PersianBlocker-Deprecated.txt:1195	extended selector or action	downloadly.ir##.postfixedafterpost:upward(.g-cols)
+PersianBlocker-Deprecated.txt:1203	extended selector or action	digiboy.ir##div.slider-tab-ring:has(> h4.extra-menu:has-text(حامیان ما))
+PersianBlocker-Deprecated.txt:1224	extended selector or action	digiato.com##.todaysNewsList__posts:style(max-width: 100% !important; flex-grow: 1 !important)
+PersianBlocker-Deprecated.txt:1225	extended selector or action	digiato.com###primary:not(> .categoriesPageHead:has-text(رپورتاژ آگهی)).rowList > li:has(a[href*="/promoted/"])
+PersianBlocker-Deprecated.txt:1227	doc	||www.digikala.com^$doc,removeparam=promo_name
+PersianBlocker-Deprecated.txt:1228	doc	||www.digikala.com^$doc,removeparam=promo_position
+PersianBlocker-Deprecated.txt:1229	doc	||www.digikala.com^$doc,removeparam=promo_creative
+PersianBlocker-Deprecated.txt:1230	doc	||www.digikala.com^$doc,removeparam=bCode
+PersianBlocker-Deprecated.txt:1231	doc	||www.digikala.com^$doc,removeparam=camCode
+PersianBlocker-Deprecated.txt:1237	extended selector or action	www.digikala.com##div.flex.w-full > div.grow.min-w-0 > div[class*="styles_PdpProductContent__s"]:has(> div.break-words > div.text-body-2:has-text(آگهی‌شده))
+PersianBlocker-Deprecated.txt:1239	extended selector or action	digikala.com##div.py-2:has(> div.items-center > div.swiper-container > div.swiper-wrapper > div.swiper-slide > div.h-full > div.flex > span.text-caption:has-text(سفارشی))
+PersianBlocker-Deprecated.txt:1241	removeparam	||digikalajet.com^$removeparam=/promo/
+PersianBlocker-Deprecated.txt:1242	removeparam	||digikalajet.com^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:1243	removeparam	||digistyle.com^$removeparam=/promo/
+PersianBlocker-Deprecated.txt:1244	removeparam	||digistyle.com^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:1251	doc	||open-platform-redirect.divar.ir^$doc,removeparam=source
+PersianBlocker-Deprecated.txt:1253	extended selector or action	divar.ir##div.kt-modal__contents > div.kt-modal__body a.button-row-item[href^="https://open-platform-redirect.divar.ir?app_slug=karnameh_price_evaluation"] > div.kt-button > span.kt-text-truncate::after:style(content: ' (۱۰ هزار تومان)' !important;)
+PersianBlocker-Deprecated.txt:1263	scriptlet or HTML filtering	downloadha.com##+js(aeld, DOMContentLoaded, ajax_tptn_tracker)
+PersianBlocker-Deprecated.txt:1283	extended selector or action	elmevarzesh.com##.footer-content .tag-cloud:upward(.foot-col)
+PersianBlocker-Deprecated.txt:1301	extended selector or action	eghtesadgardan.ir##.container:style(width: 95% !important;)
+PersianBlocker-Deprecated.txt:1306	extended selector or action	eghtesadepooya.ir##.container:style(width: 95% !important;)
+PersianBlocker-Deprecated.txt:1312	extended selector or action	econews.ir##.container:style(width: 95% !important;)
+PersianBlocker-Deprecated.txt:1324	extended selector or action	ecoiran.com##.latestContents:has(.bTitle:has-text(وب گردی))
+PersianBlocker-Deprecated.txt:1339	extended selector or action	entekhab.ir##div.sp_ln_box_title:has-text(نیازمندیها)
+PersianBlocker-Deprecated.txt:1343	removeparam	||eghtesadnews.com^$removeparam=rssRedirect
+PersianBlocker-Deprecated.txt:1355	scriptlet or HTML filtering	elmefarda.com##+js(aeld, contextmenu)
+PersianBlocker-Deprecated.txt:1356	extended selector or action	elmefarda.com##div#post p:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:1357	extended selector or action	elmefarda.com##div#sidebar300 > div.mywidget > div.titles:has-text(تبلیغات)
+PersianBlocker-Deprecated.txt:1358	extended selector or action	elmefarda.com##div#sidebar300 > div.mywidget > div.titles:has-text(تبلیغات) + div.titline
+PersianBlocker-Deprecated.txt:1360	extended selector or action	elmefarda.com##div.mywidget:has(> div.titles:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:1384	scriptlet or HTML filtering	fontchi.com##+js(href-sanitizer, a[href^="/goto/"], ?url -base64)
+PersianBlocker-Deprecated.txt:1389	scriptlet or HTML filtering	fam.ir##+js(json-prune, props.children.[].props.children.[].props.children.props.advertisment)
+PersianBlocker-Deprecated.txt:1392	scriptlet or HTML filtering	fileboro.com##+js(acis, document.onselectstart, killCopy)
+PersianBlocker-Deprecated.txt:1393	scriptlet or HTML filtering	fileboro.com##+js(aopw, document.oncopy)
+PersianBlocker-Deprecated.txt:1416	scriptlet or HTML filtering	filmnet.ir##+js(json-prune, trace data.vast_url data.ads)
+PersianBlocker-Deprecated.txt:1419	extended selector or action	filmnet.ir##div#player-container svg[width="48"][height="48"][viewBox="0 0 64 64"] > g[opacity="0.6"]:upward(svg)
+PersianBlocker-Deprecated.txt:1421	scriptlet or HTML filtering	fontyab.com##+js(set, time1, 0)
+PersianBlocker-Deprecated.txt:1422	scriptlet or HTML filtering	fontyab.com##+js(set, time30, 0)
+PersianBlocker-Deprecated.txt:1425	extended selector or action	filmsky.ir##.widget > .widget_title:has-text(پیوندهای مفید):upward(.widget)
+PersianBlocker-Deprecated.txt:1427	extended selector or action	farsifilm.ir##.aside-inner > .widget-sidebar > .title:has-text(/بنر شماره|تبلیغات متنی/):upward(.widget-sidebar)
+PersianBlocker-Deprecated.txt:1441	extended selector or action	farachart.com##div.sidebar > div.widget:has(> div.widget-head > h3:has-text(تبلیغات))
+PersianBlocker-Deprecated.txt:1442	extended selector or action	farachart.com##div.g:has(> div.g-col > span[style]:has-text(تبلیغات)):has( div.post-link-box1)
+PersianBlocker-Deprecated.txt:1445	scriptlet or HTML filtering	fidibo.com##+js(set, navigator.userAgent, '')
+PersianBlocker-Deprecated.txt:1446	scriptlet or HTML filtering	fidibo.com##+js(set, navigator.appVersion, '')
+PersianBlocker-Deprecated.txt:1447	scriptlet or HTML filtering	fidibo.com##+js(set, navigator.appName, '')
+PersianBlocker-Deprecated.txt:1481	extended selector or action	fardanews.com##.n-first-col-left:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:1502	scriptlet or HTML filtering	farnet.io##+js(acis, eif)
+PersianBlocker-Deprecated.txt:1505	extended selector or action	farnet.io##.content-column:not(> .archive-title:has-text(رپرتاژ تبلیغاتی)) .item-inner:has(a[href*="/pr/"])
+PersianBlocker-Deprecated.txt:1521	extended selector or action	gameeroid.com##span#is_count, span#is_not:remove()
+PersianBlocker-Deprecated.txt:1522	extended selector or action	gameeroid.com##a#is_link:style(display: inline-block !important;)
+PersianBlocker-Deprecated.txt:1525	scriptlet or HTML filtering	ganjipakhsh.com##+js(aeld, , t.preventDefault)
+PersianBlocker-Deprecated.txt:1528	extended selector or action	gamemods.ir##div#sidebar > aside > section.widget_text:has(> a > h5:has-text(تبلیغات))
+PersianBlocker-Deprecated.txt:1546	extended selector or action	7ganj.ir##.herald-sidebar .widget:has(.widget-title:has-text(تبلیغات)) p:not(:has(a[href*="kurdsoft"])):not(:has(a[href*="7ganj.ir"]))
+PersianBlocker-Deprecated.txt:1548	scriptlet or HTML filtering	getandroid.ir##+js(nowoif)
+PersianBlocker-Deprecated.txt:1553	extended selector or action	gamesetup.ir##.sidebar > .box > .behtarinbacklink:upward(.box)
+PersianBlocker-Deprecated.txt:1561	extended selector or action	gostaresh.news##.main_wrapper:style(max-width: 95% !important;)
+PersianBlocker-Deprecated.txt:1562	extended selector or action	gostaresh.news##.right_col:style(width: 95% !important;)
+PersianBlocker-Deprecated.txt:1563	extended selector or action	gostaresh.news##.page_first_clm:style(width: 70% !important;)
+PersianBlocker-Deprecated.txt:1564	extended selector or action	gostaresh.news##.page_second_clm:style(width: 30% !important;)
+PersianBlocker-Deprecated.txt:1595	extended selector or action	ghatreh.com##table > tbody > tr > td > .dagh > strong:has-text(اخبار تبلیغاتی)
+PersianBlocker-Deprecated.txt:1600	extended selector or action	graphiran.com##div[id$="col-up"]:has-text(تبلیغات)
+PersianBlocker-Deprecated.txt:1601	extended selector or action	graphiran.com##div[id$="col-up"]:has-text(تبلیغات) + div[id$="col-body"]
+PersianBlocker-Deprecated.txt:1613	extended selector or action	gadgetnews.net##.ads-top:style(visibility: hidden !important;)
+PersianBlocker-Deprecated.txt:1614	extended selector or action	gadgetnews.net##.logo:style(position: static !important;)
+PersianBlocker-Deprecated.txt:1625	extended selector or action	hellodigi.ir##div#sp-right > div.sp-column > div.sp-module:has(> h3.sp-module-title:has-text(حامیان ما))
+PersianBlocker-Deprecated.txt:1633	extended selector or action	harmonydl.us##.cside1 > .hside2:has-text(تبلیغات):upward(.cside1)
+PersianBlocker-Deprecated.txt:1641	scriptlet or HTML filtering	hamisheonline.com##+js(acis, document.onclick, Hamisheonlinepaps)
+PersianBlocker-Deprecated.txt:1643	scriptlet or HTML filtering	hamtamovie.nl##+js(href-sanitizer, a[href^="https://hamtamovie.nl/dl/?url="], ?url)
+PersianBlocker-Deprecated.txt:1644	extended selector or action	hamtamovie.nl##section#left-side > aside > h4:has-text(تبلیغات):upward(aside)
+PersianBlocker-Deprecated.txt:1649	extended selector or action	harfetaze.com##aside.sidebar-right > div.box:has(> div.title > h4.title-text:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:1664	extended selector or action	hamshahrionline.ir###ads-container > .box > header:has-text(وبگردی):upward(.box)
+PersianBlocker-Deprecated.txt:1684	extended selector or action	iranidata.com##.m-ads:upward(.sidebar-left-item.content)
+PersianBlocker-Deprecated.txt:1686	scriptlet or HTML filtering	iranstar.com##+js(ra, onselectstart|oncopy|oncontextmenu, body)
+PersianBlocker-Deprecated.txt:1687	scriptlet or HTML filtering	iranstar.com##+js(acis, jQuery, Drupal)
+PersianBlocker-Deprecated.txt:1695	scriptlet or HTML filtering	itarfand.com##+js(acis, jQuery, contextmenu)
+PersianBlocker-Deprecated.txt:1698	removeparam	||iranecar.com^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:1702	removeparam	||profile.iwmf.ir^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:1706	extended selector or action	imna.ir##.main-content:style(max-width: 100% !important; flex-grow: 1 !important;)
+PersianBlocker-Deprecated.txt:1710	extended selector or action	imna.ir##.box:has(header:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:1724	extended selector or action	my.irancell.ir##div[class^="css-"][dir="auto"]:has-text(بازارگاه)
+PersianBlocker-Deprecated.txt:1725	extended selector or action	my.irancell.ir##div[class^="css-"][dir="auto"]:has-text(بازارگاه) + div[class^="css-"]:empty + div[class^="css-"]:has(> div[class^="css-"][style] > div[class^="css-"]:empty + div[class^="css-"][style] > div[style="width: 25%;"] > div[tabindex="0"][style="transition-duration: 0s;"])
+PersianBlocker-Deprecated.txt:1732	extended selector or action	idehalmag.com##:not(:matches-path(/reportage)) .main-term-4998:remove()
+PersianBlocker-Deprecated.txt:1733	extended selector or action	idehaltech.com##:not(:matches-path(/reportage)) .main-term-4662:remove()
+PersianBlocker-Deprecated.txt:1738	scriptlet or HTML filtering	iwo.ir##+js(nano-sib)
+PersianBlocker-Deprecated.txt:1768	extended selector or action	iranjib.ir##div#column3 > table.sidea > tbody > tr:has(> td > div.mybox > h4:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:1792	extended selector or action	isna.ir##div.col-md-7:style(width: 75% !important;)
+PersianBlocker-Deprecated.txt:1807	scriptlet or HTML filtering	jobvision.ir##+js(no-xhr-if, candidatelogapi method:POST)
+PersianBlocker-Deprecated.txt:1814	scriptlet or HTML filtering	javan-musics.com##+js(aeld, load, contextmenu)
+PersianBlocker-Deprecated.txt:1815	scriptlet or HTML filtering	javan-musics.com##+js(ra, onmousedown|onselectstart, body)
+PersianBlocker-Deprecated.txt:1820	scriptlet or HTML filtering	jafekri.com##^script[id^="wccp_"]
+PersianBlocker-Deprecated.txt:1821	extended selector or action	jafekri.com##*:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlocker-Deprecated.txt:1822	scriptlet or HTML filtering	jafekri.com##^style:has-text(@media print)
+PersianBlocker-Deprecated.txt:1824	scriptlet or HTML filtering	jafekri.com##+js(acis, reEnable)
+PersianBlocker-Deprecated.txt:1825	scriptlet or HTML filtering	jafekri.com##+js(acis, document.oncontextmenu)
+PersianBlocker-Deprecated.txt:1826	scriptlet or HTML filtering	jafekri.com##+js(acis, jQuery, wccp_pro)
+PersianBlocker-Deprecated.txt:1827	scriptlet or HTML filtering	jafekri.com##+js(acis, clear_body_at_all_for_extentions)
+PersianBlocker-Deprecated.txt:1828	extended selector or action	jafekri.com##style:has-text(@media print):remove()
+PersianBlocker-Deprecated.txt:1831	removeparam	||podbean.com/player^$xhr,removeparam=referrer
+PersianBlocker-Deprecated.txt:1832	removeparam	||podbean.com/pb^$media,removeparam=pbss
+PersianBlocker-Deprecated.txt:1841	scriptlet or HTML filtering	jeyran.net##+js(acis, document.oncontextmenu)
+PersianBlocker-Deprecated.txt:1845	extended selector or action	jeyran.net##.main-content > .row > .content, .main-conten:style(max-width: 99% !important; flex: 0 0 99% !important;)
+PersianBlocker-Deprecated.txt:1868	doc	||jobinja.ir^$doc,removeparam=_ref
+PersianBlocker-Deprecated.txt:1869	extended selector or action	jobinja.ir##div.c-forceToLogin__content:style(filter: none !important; opacity: 1 !important;)
+PersianBlocker-Deprecated.txt:1874	scriptlet or HTML filtering	karbord.io##+js(no-fetch-if, SearchiaClick)
+PersianBlocker-Deprecated.txt:1884	scriptlet or HTML filtering	kihanb.ir##^script:has-text(document.oncontextmenu=)
+PersianBlocker-Deprecated.txt:1885	scriptlet or HTML filtering	kihanb.ir##^style:has-text(user-select)
+PersianBlocker-Deprecated.txt:1886	scriptlet or HTML filtering	kihanb.ir##^style[media="print"]:has-text(display:none)
+PersianBlocker-Deprecated.txt:1888	scriptlet or HTML filtering	kihanb.ir##+js(rmnt, script, document.oncontextmenu=)
+PersianBlocker-Deprecated.txt:1889	extended selector or action	kihanb.ir##style:has-text(user-select):remove()
+PersianBlocker-Deprecated.txt:1890	extended selector or action	kihanb.ir##style[media="print"]:has-text(display:none):remove()
+PersianBlocker-Deprecated.txt:1894	extended selector or action	khodrotak.com##section.other_news > header:has-text(رپرتاژ)
+PersianBlocker-Deprecated.txt:1895	extended selector or action	khodrotak.com##section.other_news > header:has-text(رپرتاژ) + div
+PersianBlocker-Deprecated.txt:1907	extended selector or action	khodropluss.ir##.aside_boxs > .title_nt_box:has-text(تبلیغ):upward(.aside_boxs)
+PersianBlocker-Deprecated.txt:1919	extended selector or action	khanefootball.com##.bahavadaran-news > .header-section:has-text(دیگر رسانه ها)
+PersianBlocker-Deprecated.txt:1930	extended selector or action	khaandaniha.ir##.col-md-21:style(width: 70% !important;)
+PersianBlocker-Deprecated.txt:1931	extended selector or action	khaandaniha.ir##.col-md-9:style(width: 30% !important;)
+PersianBlocker-Deprecated.txt:1942	extended selector or action	konkur.in##.part-content-wordpres > .title-section:has-text(پست تبلیغاتی):upward(.part-content-wordpres)
+PersianBlocker-Deprecated.txt:1943	extended selector or action	konkur.in##.small-tab-news > .sidebar-news > ul:has-text(تبلیغات متنی):upward(.small-tab-news)
+PersianBlocker-Deprecated.txt:1944	extended selector or action	konkur.in##section.tabliqat-text > header:has-text(تبلیغات متنی):upward(section.tabliqat-text)
+PersianBlocker-Deprecated.txt:1959	removeparam	||khanoumi.com^$removeparam=/^itm_/
+PersianBlocker-Deprecated.txt:1960	removeparam	||khanoumi.com^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:1961	extended selector or action	khanoumi.com##[onclick^="sendDataLayer"]:remove-attr(onclick)
+PersianBlocker-Deprecated.txt:1962	extended selector or action	khanoumi.com##[onclick^="sendBannerDataLayer"]:remove-attr(onclick)
+PersianBlocker-Deprecated.txt:1963	extended selector or action	khanoumi.com##[onclick^="sendCardDataLayer"]:remove-attr(onclick)
+PersianBlocker-Deprecated.txt:1964	extended selector or action	khanoumi.com##[onclick^="sendViewMoreDataLayer"]:remove-attr(onclick)
+PersianBlocker-Deprecated.txt:1995	scriptlet or HTML filtering	khabarpu.com##+js(nano-stb, document.getElementById, *, 0.01)
+PersianBlocker-Deprecated.txt:1997	extended selector or action	khabarpu.com##.rbox .rbox-h:has-text(تبلیغات):upward(.rbox)
+PersianBlocker-Deprecated.txt:2004	scriptlet or HTML filtering	ketabesabz.com##+js(set, KetabrahPopup, noopFunc)
+PersianBlocker-Deprecated.txt:2008	extended selector or action	kalakamuz.ir##div.sidebar > div.box:has(div.row:has-text(تبلیغات))
+PersianBlocker-Deprecated.txt:2025	scriptlet or HTML filtering	lenz.ir##+js(aeld, contextmenu, preventDefault, elements, div#rmpPlayer)
+PersianBlocker-Deprecated.txt:2026	method	||lenz.ir/api/v3/frequents/playrecord^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2027	method	||lenz.ir/api/v3/frequents/playheartbit^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2032	extended selector or action	lordroid.com##.lnk > center > a > img[alt="ADS"]:upward(center)
+PersianBlocker-Deprecated.txt:2033	extended selector or action	lordroid.com##.footer_column > div > ul > li > a:has-text(طراحی سایت)
+PersianBlocker-Deprecated.txt:2037	extended selector or action	listen2music.ir##.side_left > .side > .title:has-text(تبلیغات متنی):upward(.side_left)
+PersianBlocker-Deprecated.txt:2041	removeparam	||lendo.ir^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:2057	scriptlet or HTML filtering	lahzeakhar.com##+js(set, customnotify, noopFunc)
+PersianBlocker-Deprecated.txt:2064	doc	||github.com/Rcycc/-$doc
+PersianBlocker-Deprecated.txt:2068	extended selector or action	melkana.com##div.sidebar:style(user-select: text !important;)
+PersianBlocker-Deprecated.txt:2070	extended selector or action	mihmansho.com##div.body-main-out.select-lock:remove-class(select-lock)
+PersianBlocker-Deprecated.txt:2078	extended selector or action	mihantrader.com##div.text-white:has(> div:has-text(AD))
+PersianBlocker-Deprecated.txt:2080	scriptlet or HTML filtering	musictag.ir##+js(nowoif)
+PersianBlocker-Deprecated.txt:2082	extended selector or action	musictag.ir##body:style(cursor: revert !important;)
+PersianBlocker-Deprecated.txt:2085	redirect	||melodify.pw/serve/v1/limitation/*.mp3^$xhr,3p,domain=melodify.app,redirect=noopmp3-0.1s
+PersianBlocker-Deprecated.txt:2087	extended selector or action	mimplus.ir##div#icontent:style(display: block !important;)
+PersianBlocker-Deprecated.txt:2092	scriptlet or HTML filtering	musiceman.net##+js(rmnt, script, /popTimes_|document\.onkeydown|'contextmenu'/)
+PersianBlocker-Deprecated.txt:2094	scriptlet or HTML filtering	musiceman.net##+js(remove-attr, onmousedown|onselectstart, body)
+PersianBlocker-Deprecated.txt:2098	extended selector or action	mohandescenter.ir##div.col-12 div#ctl00_topModule1_pnlTop:has(> div.divleftmod > div.py-2 > strong:has-text(جت سئو))
+PersianBlocker-Deprecated.txt:2103	extended selector or action	mediat.ir##div.elementor > section > div.elementor-container:has(h2.heading-title:has-text(لینک‌های کاربردی))
+PersianBlocker-Deprecated.txt:2105	scriptlet or HTML filtering	musicdel.ir##+js(set, runScript, false)
+PersianBlocker-Deprecated.txt:2112	extended selector or action	music-fa.com##body:style(cursor: unset !important;)
+PersianBlocker-Deprecated.txt:2144	scriptlet or HTML filtering	musickhone.com##+js(nowoif)
+PersianBlocker-Deprecated.txt:2146	scriptlet or HTML filtering	my.mci.ir,pwa.mci.ir##+js(set, window.screen.width, 0)
+PersianBlocker-Deprecated.txt:2147	scriptlet or HTML filtering	my.mci.ir,pwa.mci.ir##+js(set, window.screen.height, 0)
+PersianBlocker-Deprecated.txt:2148	scriptlet or HTML filtering	my.mci.ir,pwa.mci.ir##+js(set, navigator.appVersion, '')
+PersianBlocker-Deprecated.txt:2149	scriptlet or HTML filtering	my.mci.ir,pwa.mci.ir##+js(set, navigator.userAgent, '')
+PersianBlocker-Deprecated.txt:2150	scriptlet or HTML filtering	my.mci.ir,pwa.mci.ir##+js(set, navigator.appName, '')
+PersianBlocker-Deprecated.txt:2169	extended selector or action	mihand.ir##.entry:has(.title:has-text(تبلیغات))
+PersianBlocker-Deprecated.txt:2191	extended selector or action	mosalasonline.com##.news-col-1:style(width: 70% !important;)
+PersianBlocker-Deprecated.txt:2192	extended selector or action	mosalasonline.com##.news-col-2:style(width: 30% !important;)
+PersianBlocker-Deprecated.txt:2202	scriptlet or HTML filtering	mopon.ir##+js(aeld, click, 720)
+PersianBlocker-Deprecated.txt:2203	doc	^utm_source=mopon^$doc,removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:2205	removeparam	||myket.ir^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:2217	scriptlet or HTML filtering	msbmusic.ir##+js(set, needpop, 0)
+PersianBlocker-Deprecated.txt:2219	scriptlet or HTML filtering	mybia4music.com##^script:has-text(pa_vc_url)
+PersianBlocker-Deprecated.txt:2221	scriptlet or HTML filtering	mybia4music.com##+js(acis, pa_vc_url)
+PersianBlocker-Deprecated.txt:2224	extended selector or action	mybia4music.com##aside#left > .box > .title:has-text(تبلیغات):upward(.box)
+PersianBlocker-Deprecated.txt:2229	extended selector or action	marzfun.com##aside:has(aside>div>div>span:has-text(تبلیغ))
+PersianBlocker-Deprecated.txt:2254	extended selector or action	moderndl.com##.sidebar_item > .sidebar_item__inner > .sidebar_item__title:has-text(تبلیغات متنی):upward(.sidebar_item)
+PersianBlocker-Deprecated.txt:2282	scriptlet or HTML filtering	myhastidl.cam##+js(set, needpop, 0)
+PersianBlocker-Deprecated.txt:2303	scriptlet or HTML filtering	noorlib.ir##+js(aeld, copy, throw)
+PersianBlocker-Deprecated.txt:2306	method	||noorlib.ir/api/book/insertClientBookVisitLog^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2307	method	||noorlib.ir/api/user/setUserFootprintOnBook^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2308	method	||noorlib.ir/api/user/registerUserStudyLog^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2309	extended selector or action	noorlib.ir##div.page-contents > div.footnote-list-container:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:2314	scriptlet or HTML filtering	naslmusic.ir##+js(nowoif)
+PersianBlocker-Deprecated.txt:2320	csp	||najiremix.ir^$csp=frame-src 'none'
+PersianBlocker-Deprecated.txt:2321	scriptlet or HTML filtering	najiremix.ir##^script:has-text(window.location=)
+PersianBlocker-Deprecated.txt:2323	scriptlet or HTML filtering	najiremix.ir##+js(rmnt, script, window.location=)
+PersianBlocker-Deprecated.txt:2330	extended selector or action	nex11music.ir,show-music.ir##div.side_left > div.side > div.title:has-text(تبلیغات متنی):upward(div.side)
+PersianBlocker-Deprecated.txt:2343	scriptlet or HTML filtering	nab-music.com##+js(aopr, vc_url)
+PersianBlocker-Deprecated.txt:2348	extended selector or action	niniban.com##section:has(> header > h4:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:2360	scriptlet or HTML filtering	netgasht.com##+js(set, needpop, 0)
+PersianBlocker-Deprecated.txt:2374	scriptlet or HTML filtering	play.namava.ir##+js(json-prune, result.commercialUrl result.watermark)
+PersianBlocker-Deprecated.txt:2375	scriptlet or HTML filtering	play.namava.ir##+js(no-xhr-if, PlayReports)
+PersianBlocker-Deprecated.txt:2409	extended selector or action	55online.news###webgardi_list:upward(.section_cnt)
+PersianBlocker-Deprecated.txt:2412	scriptlet or HTML filtering	opizo.me##+js(set, count, 0)
+PersianBlocker-Deprecated.txt:2413	extended selector or action	opizo.me##form[action^="link/topPageSubmit/"], div#linkStr:others()
+PersianBlocker-Deprecated.txt:2418	extended selector or action	parallelsanat.com##body:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:2423	scriptlet or HTML filtering	persian-fa.ir##+js(rmnt, script, displayCountryInConsole)
+PersianBlocker-Deprecated.txt:2436	method	||paziresh24.com/patient/api/webvitals^$beacon,1p,method=POST
+PersianBlocker-Deprecated.txt:2437	method	||search.paziresh24.com/seapi/stat^$xhr,1p,method=POST
+PersianBlocker-Deprecated.txt:2439	method	||paziresh24.com/services/collector^$xhr,1p,method=POST
+PersianBlocker-Deprecated.txt:2454	extended selector or action	payamekhabar.ir##section.main_c:style(width: 76% !important;)
+PersianBlocker-Deprecated.txt:2461	scriptlet or HTML filtering	public-psychology.ir##+js(rmnt, script, document.oncontextmenu =)
+PersianBlocker-Deprecated.txt:2463	extended selector or action	public-psychology.ir##body:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:2475	extended selector or action	plaza.ir##.post > .post__content > .post__category:has-text(رپورتاژ آگهی):upward(.post)
+PersianBlocker-Deprecated.txt:2479	extended selector or action	par30media.com##.right-sidebar > aside > .tit-side:has-text(لینک های مفید):upward(aside)
+PersianBlocker-Deprecated.txt:2488	scriptlet or HTML filtering	power-music.ir##+js(nowoif)
+PersianBlocker-Deprecated.txt:2492	extended selector or action	power-music.ir##.sidbar > p > strong:has-text(پیوندها):upward(.sidbar)
+PersianBlocker-Deprecated.txt:2504	extended selector or action	pichak.net##noscript:remove()
+PersianBlocker-Deprecated.txt:2517	scriptlet or HTML filtering	p30konkor.com##+js(aopr, nocontext)
+PersianBlocker-Deprecated.txt:2518	scriptlet or HTML filtering	p30konkor.com##+js(acs, disableSelection, reEnable)
+PersianBlocker-Deprecated.txt:2519	extended selector or action	p30konkor.com##style:has-text(@media print):remove()
+PersianBlocker-Deprecated.txt:2521	extended selector or action	p30konkor.com##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlocker-Deprecated.txt:2522	method	||p30konkor.com/wp-json/wordpress-popular-posts/v2/views/$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2525	extended selector or action	p30konkor.com##div.adcontainer div#p30konkor-ads-p > div.bs-vc-wrapper > div.vc_col-sm-4:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:2551	extended selector or action	parsnaz.com##body > div#warpper:style(max-width: 90% !important;)
+PersianBlocker-Deprecated.txt:2615	extended selector or action	1pezeshk.com##div.wpb_column:has(h3.section-heading:has-text(رپورتاژ))
+PersianBlocker-Deprecated.txt:2616	extended selector or action	1pezeshk.com##div#custom_html-3:has(p.section-heading:has-text(رپورتاژ))
+PersianBlocker-Deprecated.txt:2617	extended selector or action	1pezeshk.com##div.wpb_column:has(div.section-heading:has-text(آگهی متنی))
+PersianBlocker-Deprecated.txt:2618	extended selector or action	1pezeshk.com##div.wbie:has(div.section-heading:has-text(آگهی متنی))
+PersianBlocker-Deprecated.txt:2632	scriptlet or HTML filtering	play.radiojavan.com##+js(set, appConfig.skips_limit, 60000)
+PersianBlocker-Deprecated.txt:2634	scriptlet or HTML filtering	rebec.ir##+js(aeld, /contextmenu|keydown|dragstart|mousemove/, return"undefined")
+PersianBlocker-Deprecated.txt:2643	extended selector or action	reymit.ir##div.featured-holder > div.owl-carousel > div.owl-stage-outer > div.owl-stage > div.owl-item:has(> div.item > div > div.placeholder > iframe[src^="https://a.reymit.ir/"]):remove()
+PersianBlocker-Deprecated.txt:2651	method	||raavito.com/ws/usage/submit^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2653	extended selector or action	rastikerdar.blog.ir##body > div#wrp::before:style(content: '«مرد نکونام نمیرد هرگز / مرده آن است که نامش به نکویی نبرند»' !important; color: #E6000D !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:2654	extended selector or action	rastikerdar.blog.ir##body > div#wrp > div.main_menu::before:style(content: 'روحت شاد صابر جان. (PersianBlocker)' !important; color: #E6000D !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:2669	scriptlet or HTML filtering	rasm.io##+js(set-local-storage-item, VisitedCompanies, $remove$)
+PersianBlocker-Deprecated.txt:2673	extended selector or action	rasm.io##div.MuiGrid-root[class*="hsCode_LimitedItem__"]:style(-webkit-filter: none !important; filter: none !important; pointer-events: auto !important;)
+PersianBlocker-Deprecated.txt:2678	extended selector or action	rouydad24.ir##.container, .main:style(width: 95% !important;)
+PersianBlocker-Deprecated.txt:2683	removeparam	||rightel.ir^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:2693	strict3p	*$image,strict3p,domain=rozup.ir
+PersianBlocker-Deprecated.txt:2698	extended selector or action	rokna.net##div.margin-bottom-16 > section.various-cnt:has(> header.default-header > h2.title:has-text(بازرگانی))
+PersianBlocker-Deprecated.txt:2699	extended selector or action	rokna.net##header.default-header-2 > h2.title:has-text(وبگردی)
+PersianBlocker-Deprecated.txt:2749	scriptlet or HTML filtering	subkade.ir##+js(nano-sib, countdown)
+PersianBlocker-Deprecated.txt:2750	extended selector or action	subkade.ir##div.sk-side:has(> div.sk-side-title:has-text(/لینک‌های پیشنهادی|منتخب پیشنهاد امروز|روز/))
+PersianBlocker-Deprecated.txt:2752	extended selector or action	subkade.ir##html:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:2767	redirect	||safarmarket.com/api/v1/trace/traceFlight^$xhr,1p,redirect=noop.txt
+PersianBlocker-Deprecated.txt:2769	doc	^safarmarketId=$doc,removeparam=safarmarketId
+PersianBlocker-Deprecated.txt:2779	scriptlet or HTML filtering	shahanmusic.ir##+js(aopr, show_wpcp_message)
+PersianBlocker-Deprecated.txt:2780	scriptlet or HTML filtering	shahanmusic.ir##+js(set-attr, img[data-src], src, [data-src])
+PersianBlocker-Deprecated.txt:2781	extended selector or action	shahanmusic.ir##img[data-src]:style(opacity: 1 !important;)
+PersianBlocker-Deprecated.txt:2782	extended selector or action	shahanmusic.ir##body:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; cursor: revert !important;)
+PersianBlocker-Deprecated.txt:2785	scriptlet or HTML filtering	s-moshaver.com##+js(aeld, contextmenu)
+PersianBlocker-Deprecated.txt:2786	scriptlet or HTML filtering	s-moshaver.com##+js(set, disableSelection, noopFunc)
+PersianBlocker-Deprecated.txt:2788	scriptlet or HTML filtering	skyroom.online##+js(json-prune, result.adsText result.adsLink)
+PersianBlocker-Deprecated.txt:2792	scriptlet or HTML filtering	sclinic.ir##^script:has-text(document.oncontextmenu =)
+PersianBlocker-Deprecated.txt:2793	scriptlet or HTML filtering	sclinic.ir##^script[id^="wpcp_"]
+PersianBlocker-Deprecated.txt:2794	extended selector or action	sclinic.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlocker-Deprecated.txt:2795	scriptlet or HTML filtering	sclinic.ir##^style:has-text(@media print)
+PersianBlocker-Deprecated.txt:2797	scriptlet or HTML filtering	sclinic.ir##+js(rmnt, script, document.oncontextmenu =)
+PersianBlocker-Deprecated.txt:2798	scriptlet or HTML filtering	sclinic.ir##+js(aopr, nocontext)
+PersianBlocker-Deprecated.txt:2799	scriptlet or HTML filtering	sclinic.ir##+js(acs, disableSelection, reEnable)
+PersianBlocker-Deprecated.txt:2800	extended selector or action	sclinic.ir##style:has-text(@media print):remove()
+PersianBlocker-Deprecated.txt:2839	extended selector or action	salameno.com##.box:has(header:has-text(مفید))
+PersianBlocker-Deprecated.txt:2846	extended selector or action	shmi.ir##.left_news_box > .left:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:2847	extended selector or action	shmi.ir##.main_right_archsing > .single:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:2863	extended selector or action	shomavaeghtesad.com##.column_1:style(width: 70% !important;)
+PersianBlocker-Deprecated.txt:2864	extended selector or action	shomavaeghtesad.com##.column_2:style(width: 30% !important;)
+PersianBlocker-Deprecated.txt:2868	extended selector or action	shereno.com##.widget:has(.widget_title:has-text(پیوند))
+PersianBlocker-Deprecated.txt:2880	scriptlet or HTML filtering	searchline.ir##+js(acis, document.oncontextmenu)
+PersianBlocker-Deprecated.txt:2881	extended selector or action	searchline.ir##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:2883	method	||api.snapp.doctor/tweety/api/v1/journey^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:2892	method	||snappfood.ir^$xhr,1p,method=get,removeparam=deviceType
+PersianBlocker-Deprecated.txt:2893	method	||snappfood.ir^$xhr,1p,method=get,removeparam=appVersion
+PersianBlocker-Deprecated.txt:2894	method	||snappfood.ir^$xhr,1p,method=get,removeparam=UDID
+PersianBlocker-Deprecated.txt:2896	scriptlet or HTML filtering	app.snapp.taxi##+js(json-prune, data.geocampaigns)
+PersianBlocker-Deprecated.txt:2916	extended selector or action	shomanews.com##.row_one_content:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:2932	removeparam	||sourceiran.com^$removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:2947	extended selector or action	sakhtafzarmag.com##.dinu:upward(.widget)
+PersianBlocker-Deprecated.txt:2955	popunder	||oneshare.ir^$popup,popunder
+PersianBlocker-Deprecated.txt:2957	extended selector or action	sarzamindownload.com##.OpenTable > div > center > a[rel="nofollow"] > .img-responsive:upward(.OpenTable)
+PersianBlocker-Deprecated.txt:2958	extended selector or action	sarzamindownload.com##.GSBlock > div > .title > h3:has-text(لینک های ویژه):upward(.GSBlock)
+PersianBlocker-Deprecated.txt:2959	extended selector or action	sarzamindownload.com##.OpenTable > h2:has-text(مقالات):upward(.OpenTable)
+PersianBlocker-Deprecated.txt:2960	extended selector or action	sarzamindownload.com##.GSLiveTab > .tab_container1 > #tab3 > h2:has-text(مقالات):upward(.GSLiveTab)
+PersianBlocker-Deprecated.txt:2981	extended selector or action	skinak.ir##div.left-body:has(> div.left-title:has-text(لینک دوستان))
+PersianBlocker-Deprecated.txt:3000	extended selector or action	shahrsakhtafzar.com##:not(:matches-path(/fa/news/pr)) .items-row:has(.sazitem_imgcat:has-text(رپورتاژ آگهی))
+PersianBlocker-Deprecated.txt:3032	scriptlet or HTML filtering	saednews.com##+js(aeld, DOMContentLoaded, videojs.ads)
+PersianBlocker-Deprecated.txt:3033	scriptlet or HTML filtering	saednews.com##+js(aopr, fixedPostGroups)
+PersianBlocker-Deprecated.txt:3035	extended selector or action	saednews.com##div.px-3:has(a > span:has-text(AD))
+PersianBlocker-Deprecated.txt:3041	extended selector or action	saat24.news##li[id^="ad"]:upward(section.box)
+PersianBlocker-Deprecated.txt:3042	extended selector or action	saat24.news##section.box ul > li.bklnk:upward(section.box)
+PersianBlocker-Deprecated.txt:3060	scriptlet or HTML filtering	targoman.ir##+js(nostif, updateAdContents)
+PersianBlocker-Deprecated.txt:3065	scriptlet or HTML filtering	tinroid.ir##+js(aopr, tinPa)
+PersianBlocker-Deprecated.txt:3069	scriptlet or HTML filtering	tmk.ir##+js(json-prune, data, data.vast data.content data.ad_id)
+PersianBlocker-Deprecated.txt:3070	redirect	||tamashakhoneh.ir/src/video/intro.mp4^$media,3p,domain=tmk.ir,redirect=noopmp3-0.1s
+PersianBlocker-Deprecated.txt:3077	scriptlet or HTML filtering	tak3da.com##+js(aopr, SGPB_POPUP_PARAMS)
+PersianBlocker-Deprecated.txt:3082	scriptlet or HTML filtering	tarfandha.org##^script:has-text(vc_url)
+PersianBlocker-Deprecated.txt:3084	scriptlet or HTML filtering	tarfandha.org##+js(acis, vc_url)
+PersianBlocker-Deprecated.txt:3093	doc	^utm_source=takhfife.com^$doc,removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:3105	scriptlet or HTML filtering	tamasha.com##+js(set, socketUrl, undefined)
+PersianBlocker-Deprecated.txt:3106	scriptlet or HTML filtering	tamasha.com##+js(set, VASTEnabled, false)
+PersianBlocker-Deprecated.txt:3107	scriptlet or HTML filtering	tamasha.com##+js(set, vastURL, [])
+PersianBlocker-Deprecated.txt:3108	scriptlet or HTML filtering	tamasha.com##+js(cookie-remover, tracker_visitor_id)
+PersianBlocker-Deprecated.txt:3119	removeparam	||app.technews-iran.com^$removeparam=_gl
+PersianBlocker-Deprecated.txt:3120	removeparam	||app.technews-iran.com^$removeparam=_ga
+PersianBlocker-Deprecated.txt:3122	extended selector or action	technews-iran.com##.sidebar > .d-flex > aside > section > figure:has(a[href*="ad.technews-iran.com/"]):upward(.sidebar)
+PersianBlocker-Deprecated.txt:3124	extended selector or action	technews-iran.com##.col-12.col-md-8:style(max-width: 100% !important; flex: 0 0 100% !important; margin-right: 0 !important;)
+PersianBlocker-Deprecated.txt:3126	doc	^utm_source=Torob^$doc,removeparam=/^utm_/
+PersianBlocker-Deprecated.txt:3127	doc	||api.torob.com^$doc,xhr,1p,removeparam=android_app_ver
+PersianBlocker-Deprecated.txt:3128	doc	||api.torob.com^$doc,xhr,1p,removeparam=pre_prk
+PersianBlocker-Deprecated.txt:3129	doc	||api.torob.com^$doc,xhr,1p,removeparam=source
+PersianBlocker-Deprecated.txt:3130	doc	||api.torob.com^$doc,xhr,1p,removeparam=uid
+PersianBlocker-Deprecated.txt:3131	doc	||api.torob.com^$doc,xhr,1p,removeparam=discover_method
+PersianBlocker-Deprecated.txt:3132	doc	||api.torob.com^$doc,xhr,1p,removeparam=_bt__experiment
+PersianBlocker-Deprecated.txt:3135	doc	||api.torob.com^$doc,xhr,1p,removeparam=suid
+PersianBlocker-Deprecated.txt:3136	doc	||api.torob.com^$doc,xhr,1p,removeparam=bvid
+PersianBlocker-Deprecated.txt:3137	doc	||api.torob.com^$doc,xhr,1p,removeparam=session_id
+PersianBlocker-Deprecated.txt:3138	doc	||api.torob.com^$doc,xhr,1p,removeparam=is_adv
+PersianBlocker-Deprecated.txt:3139	doc	||api.torob.com^$doc,xhr,1p,removeparam=btn
+PersianBlocker-Deprecated.txt:3140	doc	||api.torob.com^$doc,xhr,1p,removeparam=shop_rank
+PersianBlocker-Deprecated.txt:3141	doc	||api.torob.com^$doc,xhr,1p,removeparam=device
+PersianBlocker-Deprecated.txt:3142	doc	||api.torob.com^$doc,xhr,1p,removeparam=_url_referrer
+PersianBlocker-Deprecated.txt:3143	doc	||api.torob.com^$doc,xhr,1p,removeparam=_http_referrer
+PersianBlocker-Deprecated.txt:3144	doc	||api.torob.com^$doc,xhr,1p,removeparam=_ft__shop_score
+PersianBlocker-Deprecated.txt:3145	doc	||api.torob.com^$doc,xhr,1p,removeparam=_ft__ab_test
+PersianBlocker-Deprecated.txt:3146	doc	||api.torob.com^$doc,xhr,1p,removeparam=user_id
+PersianBlocker-Deprecated.txt:3147	doc	||api.torob.com/v4/product-page/redirect^$doc,removeparam=search_id
+PersianBlocker-Deprecated.txt:3150	extended selector or action	torob.com##div.buy_box > a.cheapest-seller-wrapper > div.online_seller div.online_badge:has-text(آگهی):upward(div.buy_box)
+PersianBlocker-Deprecated.txt:3161	scriptlet or HTML filtering	takmili.com##+js(acis, document.oncontextmenu)
+PersianBlocker-Deprecated.txt:3162	scriptlet or HTML filtering	takmili.com##+js(set, disable_copy, noopFunc)
+PersianBlocker-Deprecated.txt:3163	scriptlet or HTML filtering	takmili.com##+js(set, disable_drag_text, noopFunc)
+PersianBlocker-Deprecated.txt:3164	scriptlet or HTML filtering	takmili.com##+js(set, disable_hot_keys, noopFunc)
+PersianBlocker-Deprecated.txt:3165	scriptlet or HTML filtering	takmili.com##+js(set, disable_drag_images, noopFunc)
+PersianBlocker-Deprecated.txt:3166	scriptlet or HTML filtering	takmili.com##+js(set, dealWithPrintScrKey, noopFunc)
+PersianBlocker-Deprecated.txt:3167	scriptlet or HTML filtering	takmili.com##+js(ra, draggable, , stay)
+PersianBlocker-Deprecated.txt:3170	extended selector or action	takmili.com##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:3171	extended selector or action	takmili.com##*::selection:style(background-color:#338FFF!important)
+PersianBlocker-Deprecated.txt:3172	extended selector or action	takmili.com##style:has-text(wccp):remove()
+PersianBlocker-Deprecated.txt:3173	extended selector or action	takmili.com##style:has-text(user-select):remove()
+PersianBlocker-Deprecated.txt:3180	extended selector or action	techfars.com##:not(:matches-path(/category/website/reportage/)) .box:has-text(رپورتاژ آگهی)
+PersianBlocker-Deprecated.txt:3192	extended selector or action	techna.news##[class="widget_text sidebar-box"]:has-text(تبلیغ)
+PersianBlocker-Deprecated.txt:3193	extended selector or action	techna.news##[class="widget_text sidebar-box"]:has-text(وبگردی)
+PersianBlocker-Deprecated.txt:3206	scriptlet or HTML filtering	tabanmusic.com,texahang.org,iran-music.com##+js(aeld, load, contextmenu)
+PersianBlocker-Deprecated.txt:3207	scriptlet or HTML filtering	tabanmusic.com,texahang.org,iran-music.com##+js(ra, onmousedown|onselectstart, body)
+PersianBlocker-Deprecated.txt:3211	scriptlet or HTML filtering	iran-music.com##+js(rmnt, script, popTimes_)
+PersianBlocker-Deprecated.txt:3214	extended selector or action	texahang.org##div.right-sidebar > aside:has(> div.tit-side:has-text(پیوندهای داغ))
+PersianBlocker-Deprecated.txt:3217	extended selector or action	trainbit.com##section#downloadbox > input#btnDownload:style(display: block !important;)
+PersianBlocker-Deprecated.txt:3225	extended selector or action	techrato.com##.widget > p > #KajAds_Panel:upward(.widget)
+PersianBlocker-Deprecated.txt:3226	extended selector or action	techrato.com##:not(:matches-path(/tag/رپورتاژ-آگهی/)) .posts-list > article.tag-8164 > .clearfix > a[class="title"][href$="reportage/"]:upward(article)
+PersianBlocker-Deprecated.txt:3228	scriptlet or HTML filtering	tigatravel.com##+js(aost, document.createElement, join_telegram)
+PersianBlocker-Deprecated.txt:3238	scriptlet or HTML filtering	tabnak.ir##+js(acis, document.write, renderAds)
+PersianBlocker-Deprecated.txt:3239	extended selector or action	tabnak.ir##.film_box:has-text(مدرسه آنلاین)
+PersianBlocker-Deprecated.txt:3240	extended selector or action	tabnak.ir##.stitle_box:has(.top_title:has-text(وب گردی))
+PersianBlocker-Deprecated.txt:3241	extended selector or action	tabnak.ir##.box:has(.top_title:has-text(نیازمندیها))
+PersianBlocker-Deprecated.txt:3247	scriptlet or HTML filtering	player.telewebion.com##+js(json-prune, body.productStatus)
+PersianBlocker-Deprecated.txt:3250	method	||gateway.telewebion.com/broker/api/v1/message/twplayer^$xhr,1p,method=POST
+PersianBlocker-Deprecated.txt:3251	method	||gateway.telewebion.com/broker/api/v1/message/archive^$xhr,1p,method=POST
+PersianBlocker-Deprecated.txt:3252	method	||gateway.telewebion.com/broker/api/v1/message/live^$xhr,1p,method=options|post
+PersianBlocker-Deprecated.txt:3253	method	||data.telewebion.com/broker/api/v1/message/vod-player^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:3255	extended selector or action	telewebion.com##app-channel div.live-box:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:3259	doc	^utm_source=takhfifan^$doc,removeparam=/^utm_|tatoken/
+PersianBlocker-Deprecated.txt:3261	scriptlet or HTML filtering	takhfifan.com##+js(set, _paq, [])
+PersianBlocker-Deprecated.txt:3262	scriptlet or HTML filtering	takhfifan.com##+js(set, _paq.push, noopFunc)
+PersianBlocker-Deprecated.txt:3264	extended selector or action	takhfifan.com##input.filter:remove-attr(disabled)
+PersianBlocker-Deprecated.txt:3265	extended selector or action	takhfifan.com##input.filter:remove-class(filter)
+PersianBlocker-Deprecated.txt:3281	extended selector or action	toranji.ir###mostvisited:has(.widget-title:has-text(تبلیغات متنی))
+PersianBlocker-Deprecated.txt:3304	scriptlet or HTML filtering	tgju.org##+js(rmnt, script, ad.setAttribute)
+PersianBlocker-Deprecated.txt:3327	extended selector or action	tasnimnews.com##.col-md-9:style(width: 100% !important;)
+PersianBlocker-Deprecated.txt:3333	scriptlet or HTML filtering	tarafdari.com##+js(rmnt, script, showScrollAlert)
+PersianBlocker-Deprecated.txt:3338	method	||tarafdari.com/modules/statistics/statistics.php^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:3339	extended selector or action	tarafdari.com##aside.column-side > div.block:has(> div.block-title:has-text(وبگردی))
+PersianBlocker-Deprecated.txt:3351	extended selector or action	takskin.com##div.col-md-3 > .box.style-1 > .box-header:has-text(/تبلیغات رپورتاژ|لوگو اسپانسر/):upward(.box)
+PersianBlocker-Deprecated.txt:3354	extended selector or action	taknaz.ir##section#RightPanel > div.RBC > div.CCTS:has-text(تبلیغات متنی):upward(div.RBC)
+PersianBlocker-Deprecated.txt:3374	scriptlet or HTML filtering	uptrack.ir##+js(nowoif)
+PersianBlocker-Deprecated.txt:3376	extended selector or action	uptrack.ir##aside.widget_text > div.aside_box_title:has-text(لینک های ویژه):upward(aside.widget_text)
+PersianBlocker-Deprecated.txt:3382	removeparam	||upera.tv^$removeparam=ref
+PersianBlocker-Deprecated.txt:3397	scriptlet or HTML filtering	uupload.ir##+js(nano-sib)
+PersianBlocker-Deprecated.txt:3403	scriptlet or HTML filtering	up44.ir##+js(nano-sib, , , 0)
+PersianBlocker-Deprecated.txt:3409	scriptlet or HTML filtering	uploadboy.com##+js(cookie-remover, /captcha_key|last_file|_scrs_/)
+PersianBlocker-Deprecated.txt:3414	extended selector or action	uploadboy.com##input[type="hidden"]:is(input[name="usr_login"],input[name="referer"], input#usr_resolution, input#usr_os, input#usr_browser):remove()
+PersianBlocker-Deprecated.txt:3417	extended selector or action	uploadboy.com##body:style(overflow: auto !important;)
+PersianBlocker-Deprecated.txt:3426	scriptlet or HTML filtering	vaamfaa.ir##+js(rmnt, script, Event.MOUSEDOWN)
+PersianBlocker-Deprecated.txt:3450	extended selector or action	vipofilm.com##aside > .title:has-text(تبلیغات):upward(aside)
+PersianBlocker-Deprecated.txt:3453	scriptlet or HTML filtering	vakil.net##+js(acis, document.oncontextmenu)
+PersianBlocker-Deprecated.txt:3454	extended selector or action	vakil.net##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+PersianBlocker-Deprecated.txt:3457	scriptlet or HTML filtering	virgool.io##+js(href-sanitizer, a[href^="https://l.vrgl.ir/r?"][href*="&l=http"], ?l)
+PersianBlocker-Deprecated.txt:3461	method	/^https?:\/\/virgool\.io\/api/v1\.4\/post\/[0-9a-z]+$/$domain=virgool.io,xhr,1p,method=post
+PersianBlocker-Deprecated.txt:3462	method	||virgool.io/api2/app/session/start^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:3463	method	||virgool.io/api2/app/session/read-ratio^$xhr,1p,method=post
+PersianBlocker-Deprecated.txt:3475	extended selector or action	vazeh.com##div.main > div.mainx1 > div:has(> span.side-title:has-text(تبلیغات))
+PersianBlocker-Deprecated.txt:3508	partial (resource blocking only)	||excoino.com^$all
+PersianBlocker-Deprecated.txt:3511	partial (resource blocking only)	||irancloudmining.com^$all
+PersianBlocker-Deprecated.txt:3514	partial (resource blocking only)	||axotrade.com^$all
+PersianBlocker-Deprecated.txt:3528	partial (resource blocking only)	||yoozbit.com^$all
+PersianBlocker-Deprecated.txt:3531	partial (resource blocking only)	||nokontoken.com^$all
+PersianBlocker-Deprecated.txt:3534	partial (resource blocking only)	||aryana.io^$all
+PersianBlocker-Deprecated.txt:3535	partial (resource blocking only)	||aryacoin.io^$all
+PersianBlocker-Deprecated.txt:3536	partial (resource blocking only)	||aryastake.io^$all
+PersianBlocker-Deprecated.txt:3539	partial (resource blocking only)	||cryptoland.com^$all
+PersianBlocker-Deprecated.txt:3540	partial (resource blocking only)	||bridge.link^$all
+PersianBlocker-Deprecated.txt:3543	partial (resource blocking only)	||mtabdil.com^$all
+PersianBlocker-Deprecated.txt:3544	partial (resource blocking only)	||mttcoin.com^$all
+PersianBlocker-Deprecated.txt:3547	partial (resource blocking only)	||unique.finance^$all
+PersianBlocker-Deprecated.txt:3550	partial (resource blocking only)	||treenvest.com^$all
+PersianBlocker-Deprecated.txt:3553	partial (resource blocking only)	||artanlife.club^$all
+PersianBlocker-Deprecated.txt:3556	partial (resource blocking only)	||tastenfts.com^$all
+PersianBlocker-Deprecated.txt:3559	partial (resource blocking only)	||bemchain.io^$all
+PersianBlocker-Deprecated.txt:3562	partial (resource blocking only)	||emway.ir^$all
+PersianBlocker-Deprecated.txt:3565	partial (resource blocking only)	||defigroups.com^$all
+PersianBlocker-Deprecated.txt:3568	partial (resource blocking only)	||leumia.io^$all
+PersianBlocker-Deprecated.txt:3571	partial (resource blocking only)	||aitrades.com^$all
+PersianBlocker-Deprecated.txt:3574	partial (resource blocking only)	||propertiq.io^$all
+PersianBlocker-Deprecated.txt:3577	partial (resource blocking only)	||bixbcoin.com^$all
+PersianBlocker-Deprecated.txt:3578	partial (resource blocking only)	||bixb.exchange^$all
+PersianBlocker-Deprecated.txt:3581	partial (resource blocking only)	||synchrobit.io^$all
+PersianBlocker-Deprecated.txt:3584	partial (resource blocking only)	||arongroups.co^$all
+PersianBlocker-Deprecated.txt:3587	partial (resource blocking only)	||persia.exchange^$all
+PersianBlocker-Deprecated.txt:3590	partial (resource blocking only)	||guhtoken.org^$all
+PersianBlocker-Deprecated.txt:3593	partial (resource blocking only)	||orbitnetwork.net^$all
+PersianBlocker-Deprecated.txt:3596	partial (resource blocking only)	||kingmoney.io^$all
+PersianBlocker-Deprecated.txt:3597	partial (resource blocking only)	||utbyte.io^$all
+PersianBlocker-Deprecated.txt:3600	partial (resource blocking only)	||quahl.com^$all
+PersianBlocker-Deprecated.txt:3603	partial (resource blocking only)	||gpm.ltd^$all
+PersianBlocker-Deprecated.txt:3606	partial (resource blocking only)	||dagcoin.org^$all
+PersianBlocker-Deprecated.txt:3609	partial (resource blocking only)	||coinwallet.biz^$all
+PersianBlocker-Deprecated.txt:3612	partial (resource blocking only)	||soodland.com^$all
+PersianBlocker-Deprecated.txt:3615	partial (resource blocking only)	||minepi.com^$all
+PersianBlocker-Deprecated.txt:3618	partial (resource blocking only)	||irancoinmine.com^$all
+PersianBlocker-Deprecated.txt:3621	partial (resource blocking only)	||laqira.io^$all
+PersianBlocker-Deprecated.txt:3624	partial (resource blocking only)	||waykingroup.com^$all
+PersianBlocker-Deprecated.txt:3627	partial (resource blocking only)	||bnbmatrix.io^$all
+PersianBlocker-Deprecated.txt:3630	partial (resource blocking only)	||smartgalaxy.finance^$all
+PersianBlocker-Deprecated.txt:3633	partial (resource blocking only)	||bahatoken.site^$all
+PersianBlocker-Deprecated.txt:3636	partial (resource blocking only)	||shamining.com^$all
+PersianBlocker-Deprecated.txt:3639	partial (resource blocking only)	||t.me/BITBOD_TRADING_CLUB^$all
+PersianBlocker-Deprecated.txt:3642	partial (resource blocking only)	||ccnnetwork.co^$all
+PersianBlocker-Deprecated.txt:3645	partial (resource blocking only)	||wintap.io^$all
+PersianBlocker-Deprecated.txt:3648	partial (resource blocking only)	||frzss.com^$all
+PersianBlocker-Deprecated.txt:3651	partial (resource blocking only)	||hoho.mobi^$all
+PersianBlocker-Deprecated.txt:3654	partial (resource blocking only)	||unitedsolarinfinity.com^$all
+PersianBlocker-Deprecated.txt:3657	partial (resource blocking only)	||mogo-crypto.net^$all
+PersianBlocker-Deprecated.txt:3660	partial (resource blocking only)	||tinancefa.org^$all
+PersianBlocker-Deprecated.txt:3663	partial (resource blocking only)	||chancx.io^$all
+PersianBlocker-Deprecated.txt:3666	partial (resource blocking only)	||falixa.com^$all
+PersianBlocker-Deprecated.txt:3669	partial (resource blocking only)	||izonekala.com^$all
+PersianBlocker-Deprecated.txt:3673	partial (resource blocking only)	||laxsson.com^$all
+PersianBlocker-Deprecated.txt:3676	partial (resource blocking only)	||tradergpt.ai^$all
+PersianBlocker-Deprecated.txt:3682	partial (resource blocking only)	||mat-pnu.ir^$all
+PersianBlocker-Deprecated.txt:3687	partial (resource blocking only)	||androidupdate.download^$all
+PersianBlocker-Deprecated.txt:3690	partial (resource blocking only)	||159.100.22.89^$all
+PersianBlocker-Deprecated.txt:3691	partial (resource blocking only)	||ewpb.site^$all
+PersianBlocker-Deprecated.txt:3703	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="mygolchindl.top"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3704	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//golchindl"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3705	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="pinkfilm.me"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3706	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="filmazon."]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3707	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="30nama.com"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3708	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="4kdownload.org"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3709	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="nightmovie.top"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3710	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="kingmovi."]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3711	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="wir36.site"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3712	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="skydl.org"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3713	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//mymoviz"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3714	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//valamovie"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3715	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="yekmovie.tv"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3716	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="imovies-dl.com"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3717	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="saberfun.today"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3718	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="serialbar.xyz"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3719	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="takmovie.co"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3720	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="tak-movies.site"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3721	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//mytopmoviez"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3722	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="filmlost.ink"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3723	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="filmbin-test.buzz"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3724	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//moviefilm"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3725	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="dark-movies.tech"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3726	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//darkmovie"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3727	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="rubixfa."]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3728	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//bamabin"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3729	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//dibamovi"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3730	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="foxmovie.cyou"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3731	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="fox.cfd"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3732	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="bollywood1.sbs"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3733	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="dlfars.ir"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3734	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="king-movie.net"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3735	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="dlday.click"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3736	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="oxymovie.com"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3737	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="playrooz.com"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3738	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="kingmoviez.com"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3739	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="yekmoviez.com"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3740	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="ehsanfilm.ir"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3741	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="movie-source.net"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3742	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//digimovie"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3743	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//avamovie"]> h3::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3745	extended selector or action	www.google.com##div#gsr a[href*="mygolchindl.top"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3746	extended selector or action	www.google.com##div#gsr a[href*="//golchindl"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3747	extended selector or action	www.google.com##div#gsr a[href*="pinkfilm.me"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3748	extended selector or action	www.google.com##div#gsr a[href*="filmazon."] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3749	extended selector or action	www.google.com##div#gsr a[href*="30nama.com"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3750	extended selector or action	www.google.com##div#gsr a[href*="4kdownload.org"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3751	extended selector or action	www.google.com##div#gsr a[href*="nightmovie.top"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3752	extended selector or action	www.google.com##div#gsr a[href*="kingmovi."] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3753	extended selector or action	www.google.com##div#gsr a[href*="wir36.site"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3754	extended selector or action	www.google.com##div#gsr a[href*="skydl.org"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3755	extended selector or action	www.google.com##div#gsr a[href*="//mymoviz"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3756	extended selector or action	www.google.com##div#gsr a[href*="//valamovie"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3757	extended selector or action	www.google.com##div#gsr a[href*="yekmovie.tv"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3758	extended selector or action	www.google.com##div#gsr a[href*="imovies-dl.com"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3759	extended selector or action	www.google.com##div#gsr a[href*="saberfun.today"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3760	extended selector or action	www.google.com##div#gsr a[href*="serialbar.xyz"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3761	extended selector or action	www.google.com##div#gsr a[href*="takmovie.co"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3762	extended selector or action	www.google.com##div#gsr a[href*="tak-movies.site"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3763	extended selector or action	www.google.com##div#gsr a[href*="//mytopmoviez"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3764	extended selector or action	www.google.com##div#gsr a[href*="filmlost.ink"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3765	extended selector or action	www.google.com##div#gsr a[href*="filmbin-test.buzz"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3766	extended selector or action	www.google.com##div#gsr a[href*="//moviefilm"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3767	extended selector or action	www.google.com##div#gsr a[href*="dark-movies.tech"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3768	extended selector or action	www.google.com##div#gsr a[href*="//darkmovie"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3769	extended selector or action	www.google.com##div#gsr a[href*="rubixfa."] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3770	extended selector or action	www.google.com##div#gsr a[href*="//bamabin"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3771	extended selector or action	www.google.com##div#gsr a[href*="//dibamovi"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3772	extended selector or action	www.google.com##div#gsr a[href*="foxmovie.cyou"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3773	extended selector or action	www.google.com##div#gsr a[href*="fox.cfd"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3774	extended selector or action	www.google.com##div#gsr a[href*="bollywood1.sbs"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3775	extended selector or action	www.google.com##div#gsr a[href*="dlfars.ir"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3776	extended selector or action	www.google.com##div#gsr a[href*="king-movie.net"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3777	extended selector or action	www.google.com##div#gsr a[href*="dlday.click"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3778	extended selector or action	www.google.com##div#gsr a[href*="oxymovie.com"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3779	extended selector or action	www.google.com##div#gsr a[href*="playrooz.com"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3780	extended selector or action	www.google.com##div#gsr a[href*="kingmoviez.com"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3781	extended selector or action	www.google.com##div#gsr a[href*="yekmoviez.com"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3782	extended selector or action	www.google.com##div#gsr a[href*="ehsanfilm.ir"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3783	extended selector or action	www.google.com##div#gsr a[href*="movie-source.net"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3784	extended selector or action	www.google.com##div#gsr a[href*="//digimovie"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3785	extended selector or action	www.google.com##div#gsr a[href*="//avamovie"] div[role="link"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3787	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="mygolchindl.top"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3788	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//golchindl"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3789	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="pinkfilm.me"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3790	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="filmazon."]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3791	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="30nama.com"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3792	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="4kdownload.org"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3793	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="nightmovie.top"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3794	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="kingmovi."]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3795	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="wir36.site"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3796	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="skydl.org"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3797	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//mymoviz"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3798	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//valamovie"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3799	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="yekmovie.tv"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3800	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="imovies-dl.com"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3801	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="saberfun.today"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3802	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="serialbar.xyz"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3803	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="takmovie.co"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3804	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="tak-movies.site"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3805	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//mytopmoviez"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3806	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="filmlost.ink"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3807	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="filmbin-test.buzz"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3808	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//moviefilm"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3809	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="dark-movies.tech"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3810	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//darkmovie"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3811	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="rubixfa."]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3812	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//bamabin"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3813	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//dibamovi"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3814	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="foxmovie.cyou"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3815	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="fox.cfd"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3816	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="bollywood1.sbs"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3817	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="dlfars.ir"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3818	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="king-movie.net"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3819	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="dlday.click"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3820	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="oxymovie.com"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3821	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="playrooz.com"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3822	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="kingmoviez.com"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3823	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="yekmoviez.com"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3824	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="ehsanfilm.ir"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3825	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="movie-source.net"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3826	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//digimovie"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3827	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//avamovie"]::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3829	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="mygolchindl.top"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3830	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//golchindl"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3831	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="pinkfilm.me"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3832	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="filmazon."] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3833	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="30nama.com"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3834	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="4kdownload.org"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3835	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="nightmovie.top"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3836	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="kingmovi."] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3837	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="wir36.site"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3838	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="skydl.org"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3839	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//mymoviz"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3840	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//valamovie"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3841	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="yekmovie.tv"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3842	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="imovies-dl.com"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3843	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="saberfun.today"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3844	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="serialbar.xyz"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3845	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="takmovie.co"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3846	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="tak-movies.site"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3847	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//mytopmoviez"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3848	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="filmlost.ink"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3849	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="filmbin-test.buzz"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3850	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//moviefilm"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3851	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="dark-movies.tech"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3852	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//darkmovie"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3853	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="rubixfa."] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3854	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//bamabin"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3855	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//dibamovi"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3856	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="foxmovie.cyou"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3857	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="fox.cfd"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3858	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="bollywood1.sbs"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3859	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="dlfars.ir"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3860	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="king-movie.net"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3861	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="dlday.click"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3862	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="oxymovie.com"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3863	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="playrooz.com"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3864	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="kingmoviez.com"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3865	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="yekmoviez.com"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3866	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="ehsanfilm.ir"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3867	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="movie-source.net"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3868	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//digimovie"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3869	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="//avamovie"] div.title::after:style(content: ' [اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3874	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//zfilm"]> h3::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3875	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="zarfilm.com"]> h3::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3876	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="//filmkio"]> h3::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3877	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="kiamovie.ir"]> h3::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3878	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="animelist.tv"]> h3::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3880	extended selector or action	www.google.com##div#gsr a[href*="//zfilm"] div[role="link"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3881	extended selector or action	www.google.com##div#gsr a[href*="zarfilm.com"] div[role="link"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3882	extended selector or action	www.google.com##div#gsr a[href*="//filmkio"] div[role="link"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3883	extended selector or action	www.google.com##div#gsr a[href*="kiamovie.ir"] div[role="link"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3884	extended selector or action	www.google.com##div#gsr a[href*="animelist.tv"] div[role="link"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3886	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//zfilm"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3887	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="zarfilm.com"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3888	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="//filmkio"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3889	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="kiamovie.ir"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3890	extended selector or action	duckduckgo.com##ol.react-results--main a[data-testid="result-title-a"][href*="animelist.tv"]::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3892	extended selector or action	search.brave.com##div#results > div.snippet > a.result-header[href*="//zfilm"] > span.snippet-title::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3893	extended selector or action	search.brave.com##div#results > div.snippet > a.result-header[href*="zarfilm.com"] > span.snippet-title::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3894	extended selector or action	search.brave.com##div#results > div.snippet > a.result-header[href*="//filmkio"] > span.snippet-title::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3895	extended selector or action	search.brave.com##div#results > div.snippet > a.result-header[href*="kiamovie.ir"] > span.snippet-title::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3896	extended selector or action	search.brave.com##div#results > div.snippet > a.result-header[href*="animelist.tv"] > span.snippet-title::after:style(content: ' [نیمه‌اشتراکی] ' !important; color: #64b502 !important; font-weight: bold !important;)
+PersianBlocker-Deprecated.txt:3902	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="download.ir"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3903	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="par30dl.net"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3904	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="bosgame.ir"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3905	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="darkroid.ir"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3906	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="miniroid.com"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3907	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="tinroid.ir"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3908	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="par30games.net"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3909	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="p30day.ir"]> h3::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3910	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="downloadha.com"]> h3::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3911	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="parsigamer.ir"]> h3::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3912	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="vgdl.ir"]> h3::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3913	extended selector or action	www.google.com##div#search span[jsaction] > a[href*="magbazi.com"]> h3::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3915	extended selector or action	www.google.com##div#gsr a[href*="download.ir"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3916	extended selector or action	www.google.com##div#gsr a[href*="par30dl.net"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3917	extended selector or action	www.google.com##div#gsr a[href*="bosgame.ir"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3918	extended selector or action	www.google.com##div#gsr a[href*="darkroid.ir"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3919	extended selector or action	www.google.com##div#gsr a[href*="miniroid.com"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3920	extended selector or action	www.google.com##div#gsr a[href*="tinroid.ir"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3921	extended selector or action	www.google.com##div#gsr a[href*="par30games.net"] div[role="link"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3922	extended selector or action	www.google.com##div#gsr a[href*="downloadha.com"] div[role="link"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3923	extended selector or action	www.google.com##div#gsr a[href*="parsigamer.ir"] div[role="link"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3924	extended selector or action	www.google.com##div#gsr a[href*="magbazi.com"] div[role="link"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3925	extended selector or action	www.google.com##div#gsr a[href*="vgdl.ir"] div[role="link"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3927	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="download.ir"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3928	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="par30dl.net"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3929	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="bosgame.ir"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3930	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="darkroid.ir"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3931	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="miniroid.com"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3932	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="tinroid.ir"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3933	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="par30games.net"]::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3934	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="downloadha.com"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3935	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="parsigamer.ir"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3936	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="magbazi.com"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3937	extended selector or action	duckduckgo##ol.react-results--main a[data-testid="result-title-a"][href*="vgdl.ir"]::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3939	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="download.ir"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3940	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="par30dl.net"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3941	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="bosgame.ir"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3942	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="darkroid.ir"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3943	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="miniroid.com"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3944	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="tinroid.ir"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3945	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="par30games.net"] div.title::after:style(content: ' [حذفیات لینک دانلود] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3946	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="downloadha.com"] div.title::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3947	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="parsigamer.ir"] div.title::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3948	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="magbazi.com"] div.title::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3949	extended selector or action	search.brave.com##div#results > div.snippet > a[href*="vgdl.ir"] div.title::after:style(content: ' [لینک دانلود در کانال تلگرام] ' !important; color: #E6000D !important;)
+PersianBlocker-Deprecated.txt:3954	scriptlet or HTML filtering	oila.tj##+js(aopr, window.LOCO_DATA.copyrightTranslation)
+PersianBlocker-Deprecated.txt:3961	extended selector or action	takvim.tj##a[name^=Advertisement]:upward(.wb_element)
+PersianBlocker-Deprecated.txt:3965	extended selector or action	benawa.com##.benawa_contentarea .benawa_treeads:upward(.benawa_contentarea)
+PersianBlockerAds.txt:85	redirect	||arvanvads.ir/*.mp4^$domain=football360.ir,redirect=noopmp4-1s
+PersianBlockerAds.txt:118	extended selector or action	pedal.ir,filmzi.com##div[class^="sc-"][spacing="[object Object]"]:has( > span:has-text(تبلیغات))
+PersianBlockerAds.txt:150	method	||data.telewebion.ir/broker/api/v1/message^$method=post
+PersianBlockerAds.txt:154	extended selector or action	www.digikala.com##article > .items-center .mr-auto > .mr-1 > svg[style$="fill: var(--color-ad);"] .text-neutral-500::after:style(content: ' 🚫 (تبلیغ) 🚫 ' !important; color: red !important; font-weight: bold !important;  font-size: large !important;)
+PersianBlockerAds.txt:156	extended selector or action	www.digikala.com##div[class^="product-list_ProductList__item__"][data-product-index] > .block > .h-full[data-testid="product-card"] > article > .items-center:has(> .ml-1 > img[src="/statics/img/svg/productCard/topBadge/PromotedIncredibleOffer.svg"])::after:style(content: ' 🚫 (تبلیغ) 🚫 ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerAds.txt:161	extended selector or action	jobinja.ir##body:style(cursor: unset !important;)
+PersianBlockerAds.txt:164	extended selector or action	jobinja.ir##.c-forceToLogin__content:style(filter: none !important; -webkit-filter: none !important; opacity:1 !important;)
+PersianBlockerAds.txt:190	extended selector or action	virgool.io##body[style="overflow: hidden;"]:style(overflow: auto !important;)
+PersianBlockerAds.txt:229	extended selector or action	soft98.ir,~forum.soft98.ir##img[src^="https://img.soft98.ir/"]:upward(1):style(clip-path: circle(0) !important;)
+PersianBlockerAds.txt:245	extended selector or action	yasdl.com##.top-ads-wrap:style(width: 0px !important; height: 0px !important;)
+PersianBlockerAds.txt:276	extended selector or action	alaatv.com##*:style(user-select: text !important; -webkit-user-select: text !important;)
+PersianBlockerAds.txt:320	scriptlet or HTML filtering	gold-team.org##+js(nano-sib)
+PersianBlockerAds.txt:363	scriptlet or HTML filtering	up.20script.ir##+js(nano-stb, tick)
+PersianBlockerAds.txt:399	scriptlet or HTML filtering	digiform.ir##+js(remove-attr, oncopy|oncut|onpaste, body, complete)
+PersianBlockerAds.txt:400	scriptlet or HTML filtering	digiform.ir##+js(aeld, /pageshow|focus|blur|visibilitychange|resume|freeze/, logStateChange)
+PersianBlockerAds.txt:401	extended selector or action	digiform.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlockerAds.txt:404	extended selector or action	app.epoll.pro##*:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlockerAds.txt:407	scriptlet or HTML filtering	hamkelasi.ir##+js(nano-sib, countdown)
+PersianBlockerAds.txt:431	important	||imasdk.googleapis.com/js/core/bridge*.html^$important,from=wisgoon.com
+PersianBlockerAds.txt:448	extended selector or action	mobileweb.bankmellat.ir##.noSelect:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; user-select: text !important;)
+PersianBlockerTrackers.txt:24	method	||trustseal.e-rasaneh.ir/Trustseal^$method=post
+PersianBlockerTrackers.txt:39	removeparam	$removeparam=torob_clid
+PersianBlockerTrackers.txt:45	removeparam	||dgka.me^$removeparam=promo_name
+PersianBlockerTrackers.txt:46	removeparam	||dgka.me^$removeparam=promo_position
+PersianBlockerTrackers.txt:47	removeparam	||dgka.me^$removeparam=promo_creative
+PersianBlockerTrackers.txt:48	removeparam	||dgka.me^$removeparam=bCode
+PersianBlockerTrackers.txt:67	scriptlet or HTML filtering	alaatv.com##+js(set, Metrix, {})
+PersianBlockerTrackers.txt:68	scriptlet or HTML filtering	alaatv.com##+js(set, Metrix.deauthorizeUser, noopFunc)
+PersianBlockerTrackers.txt:69	scriptlet or HTML filtering	alaatv.com##+js(set, Metrix.init, noopFunc)
+PersianBlockerTrackers.txt:70	scriptlet or HTML filtering	alaatv.com##+js(set, zebline, {})
+PersianBlockerTrackers.txt:71	scriptlet or HTML filtering	alaatv.com##+js(set, zebline.event, {})
+PersianBlockerTrackers.txt:72	scriptlet or HTML filtering	alaatv.com##+js(set, zebline.event.track, noopFunc)
+PersianBlockerTrackers.txt:91	scriptlet or HTML filtering	aparat.com##+js(set-local-storage-item, videoPlayedCount, $remove$)
+PersianBlockerTrackers.txt:92	scriptlet or HTML filtering	aparat.com##+js(set-session-storage-item, videoWatchCount, $remove$)
+PersianBlockerTrackers.txt:108	scriptlet or HTML filtering	search.bertina.ir##+js(href-sanitizer, a[href^="/api/click?dest="], ?dest -base64)
+PersianBlockerTrackers.txt:121	scriptlet or HTML filtering	offerdaily.ir##+js(href-sanitizer, a[href^="https://offerdaily.ir/index.php?do=go&url="], ?url -base64 ?b64 -base64)
+PersianBlockerTrackers.txt:122	scriptlet or HTML filtering	offerdaily.ir##+js(href-sanitizer, a[href^="https://dgkl.io/api/v1/Click/b/"][href*="?b64="], ?b64 -base64)
+PersianBlockerTrackers.txt:133	scriptlet or HTML filtering	web.eitaa.com##+js(href-sanitizer, a[data-original-url], ?url)
+PersianBlockerCensor.txt:54	extended selector or action	www.google.com##span[jsaction] > a[href]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"]) > h3::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:55	extended selector or action	www.google.com##span[jsaction] > a[href]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"]) > h3::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:57	extended selector or action	www.google.com##div[data-snc] a[href]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"]) div[role="link"] > span::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:58	extended selector or action	www.google.com##div[data-snc] a[href]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"]) div[role="link"] > span::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:61	extended selector or action	www.bing.com##a[href][href*="&mediaurl="][target="_blank"][title][href^="/images/search?view=detail"]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"])::before:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important; font-size: large !important;)
+PersianBlockerCensor.txt:62	extended selector or action	www.bing.com##a[href][href*="&mediaurl="][target="_blank"][title][href^="/images/search?view=detail"]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"])::before:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:65	extended selector or action	duckduckgo.com##a[href][data-testid="result-title-a"]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"])::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:66	extended selector or action	duckduckgo.com##a[href][data-testid="result-title-a"]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"])::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:69	extended selector or action	www.startpage.com##div.result > a.result-link[href]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"])::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:70	extended selector or action	www.startpage.com##div.result > a.result-link[href]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"])::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:73	extended selector or action	search.brave.com##a[href][class$="heading-serpresult"]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"])::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:74	extended selector or action	search.brave.com##a[href][class$="heading-serpresult"]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"])::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:77	extended selector or action	zarebin.ir##a[href][class^="!text-link"]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"])::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:78	extended selector or action	zarebin.ir##a[href][class^="!text-link"]:where([href*="filmazon.my/"], [href*="animegate.ir/"], [href*="animegate.net/"])::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:81	extended selector or action	search.bertina.ir##h3 > a[href]:where([href*="namava.ir/"], [href*="sansorha.ir/"], [href*="karanmovie.org/"], [href*="vipofilm.com/"], [href*="fastmovie.ir/"], [href*="ir-dl.com/"], [href*="film2serial.ir/"], [href*="nama.tv/"], [href*="emimovie.com/"], [href*="donyamovie.ir/"], [href*="film2irani.ir/"], [href*="film2iranis.ir/"], [href*="netpaak.com/"], [href*="hexdownload.co/"], [href*="hexdl.com/"], [href*="filimserial.ir/"], [href*="naabmovie.ir/"], [href*="upera.tv/"], [href*="upera.shop/"], [href*="uptvs.com/"], [href*="filmr.ir/"], [href*="doostihaa.com/"], [href*="zardfilm.in/"], [href*="cooldl.net/"], [href*="dlrozaneh.ir/"], [href*="gapfilm.ir/"], [href*="hexdl.com/"], [href*="modernfilm.ir/"], [href*="vipofilm.com/"], [href*="upmedia.movie/"], [href*="filimo.com/"], [href*="film2movie.asia/"], [href*="skymovies.ir/"], [href*="filmzi.ir/"], [href*="movielandz.com/"], [href*="mer30download.com/"], [href*="disfilm.ir/"], [href*="upko.ir/"], [href*="filmekade.com/"], [href*="raycamovie.com/"], [href*="filmcase.ir/"], [href*="telvideo.ir/"], [href*="gameten.ir/"], [href*="danofilm.com/"], [href*="netpaak.ir/"], [href*="zflix.ir/"], [href*="icinemaa.com/"], [href*="filmnet.ir/"], [href*="tafrihicenter.ir/"], [href*="tvrooz.com/"], [href*="hastidl.ir/"], [href*="melofilm.ir/"], [href*="pelano.net/"], [href*="filmparsi.ir/"], [href*="upmedia.me/"])::after:style(content: ' ✂️ (دارای حذفیات) ✂️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:82	extended selector or action	search.bertina.ir##h3 > a[href]:where([href*="filmazon.my/"], [href*="animegate.net"], [href*="animegate.ir"])::after:style(content: ' 💰 (اشتراکی) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerCensor.txt:87	extended selector or action	www.google.com##a[href]:where([href*="soft98.ir/"]) > h3::after:style(content: ' ⚠️ ضد کاربر | Anti-User ⚠️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:88	extended selector or action	www.bing.com##a[href][href*="&mediaurl="][target="_blank"][title][href^="/images/search?view=detail"]:where([href*="soft98.ir/"])::before:style(content: ' ⚠️ ضد کاربر | Anti-User ⚠️ ' !important; color: red !important; font-weight: bold !important; font-size: large !important;)
+PersianBlockerCensor.txt:89	extended selector or action	duckduckgo.com##a[href][data-testid="result-title-a"]:where([href*="soft98.ir/"])::after:style(content: ' ⚠️ ضد کاربر | Anti-User ⚠️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:90	extended selector or action	search.brave.com##a[href][class$="heading-serpresult"]:where([href*="soft98.ir/"])::after:style(content: ' ⚠️ ضد کاربر | Anti-User ⚠️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:91	extended selector or action	zarebin.ir##a[href][class^="!text-link"]:where([href*="soft98.ir/"])::after:style(content: ' ⚠️ ضد کاربر | Anti-User ⚠️ ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerCensor.txt:92	extended selector or action	soft98.ir,~forum.soft98.ir##img[src^="https://img.soft98.ir/"]:upward(1):style(clip-path: circle(0) !important;)
+PersianBlockerCensor.txt:93	extended selector or action	soft98.ir,~forum.soft98.ir##html:style(position: static !important; transform: none !important; filter: none !important; -webkit-filter: none !important; backdrop-filter: none !important; opacity: 1 !important; visibility: visible !important; mix-blend-mode: normal !important; clip-path: none !important;)
+PersianBlockerCensor.txt:94	extended selector or action	soft98.ir,~forum.soft98.ir##body:style(filter: none !important; -webkit-filter: none !important; backdrop-filter: none !important; opacity: 1 !important; visibility: visible !important; mix-blend-mode: normal !important; clip-path: none !important;)
+PersianBlockerHalfPrice.txt:23	extended selector or action	www.google.com##a[href]:where([href*="par30games.net/"]) > h3::after:style(content: ' 💰 (نیم بها) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerHalfPrice.txt:26	extended selector or action	www.bing.com##a[href][href*="&mediaurl="][target="_blank"][title][href^="/images/search?view=detail"]:where([href*="par30games.net/"])::before:style(content: ' 💰 (نیم بها) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerHalfPrice.txt:29	extended selector or action	duckduckgo.com##a[href][data-testid="result-title-a"]:where([href*="par30games.net/"])::after:style(content: ' 💰 (نیم بها) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerHalfPrice.txt:32	extended selector or action	search.brave.com##a[href][class$="heading-serpresult"]:where([href*="par30games.net/"])::after:style(content: ' 💰 (نیم بها) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)
+PersianBlockerHalfPrice.txt:35	extended selector or action	zarebin.ir##a[href][class^="!text-link"]:where([href*="par30games.net/"])::after:style(content: ' 💰 (نیم بها) 💰 ' !important; color: yellow !important; font-weight: bold !important; text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;)

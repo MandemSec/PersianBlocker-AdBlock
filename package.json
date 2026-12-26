@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@adguard/agtree": "^5.0.1",
+    "css-tree": "^3.2.1"
+  },
+  "name": "persianblocker-adblock",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "convert": "node cli.js"
+  },
+  "private": true
+}
