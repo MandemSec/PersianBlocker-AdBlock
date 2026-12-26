@@ -4,6 +4,19 @@ import { convert } from './converter.js';
 
 const run = text => convert(() => text);
 
+test('writes exactly one subscription header without counting it as a rule', async () => {
+  for (const prefix of ['', '\uFEFF[Adblock Plus 2.0]\r\n! upstream title\r\n']) {
+    const result = await run(prefix + '||ads.example^');
+    assert.equal(result.list, '[Adblock Plus 2.0]\n||ads.example^\n');
+    assert.equal(result.report, 'Source\tReason\tOriginal rule\n');
+    assert.deepEqual(result.counts, { network: 1, cosmetic: 0, skipped: 0, partial: 0, duplicates: 0 });
+  }
+});
+
+test('a subscription header alone is not a usable list', async () => {
+  await assert.rejects(run('[Adblock Plus 2.0]\n'), /No usable rules found/);
+});
+
 test('desktop conversion preserves list order and reports original source lines', async () => {
   const files = {
     'PersianBlocker.txt': [
@@ -21,7 +34,7 @@ test('desktop conversion preserves list order and reports original source lines'
     ].join('\n')
   };
   const result = await convert(name => files[name]);
-  assert.equal(result.list, '||ads.example^$stylesheet,third-party\n##.banner\n||tracker.example^\n');
+  assert.equal(result.list, '[Adblock Plus 2.0]\n||ads.example^$stylesheet,third-party\n##.banner\n||tracker.example^\n');
   assert.equal(result.report, [
     'Source\tReason\tOriginal rule',
     'PersianBlockerAds.txt:3\tpartial (resource blocking only)\t||tracker.example^$all',
@@ -37,7 +50,7 @@ test('nested desktop conditions and commented includes', async () => {
     'PersianBlockerAds.txt': '||ads.example^$script,3p'
   };
   const result = await convert(name => files[name]);
-  assert.equal(result.list, '||ads.example^$script,third-party\n');
+  assert.equal(result.list, '[Adblock Plus 2.0]\n||ads.example^$script,third-party\n');
 });
 
 test('preserves exceptions and scopes and expands simple destination lists', async () => {
@@ -49,6 +62,7 @@ test('preserves exceptions and scopes and expands simple destination lists', asy
     '##.ad'
   ].join('\n'));
   assert.equal(result.list, [
+    '[Adblock Plus 2.0]',
     '@@||cdn.example^$xmlhttprequest,~third-party,domain=a.example|~b.example',
     '||a.example^$image,third-party',
     '||b.example^$image,third-party',
@@ -63,7 +77,7 @@ test('skips unsupported restrictions and records partial conversions', async () 
     '||x.example^$all', '||x.example^$xhr,method=post', 'x.example##+js(foo)',
     'x.example##div:has-text(ad)', '*$image,to=~a.example', '||example.org^$removeparam=tracking'
   ].join('\n'));
-  assert.equal(result.list, '||x.example^\n');
+  assert.equal(result.list, '[Adblock Plus 2.0]\n||x.example^\n');
   assert.equal(result.counts.partial, 1);
   assert.equal(result.counts.skipped, 5);
 });

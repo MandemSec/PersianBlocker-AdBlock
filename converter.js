@@ -135,5 +135,6 @@ export async function convert(read) {
     }
   }
   if (!unique.size) throw Error('No usable rules found');
-  return { list: [...unique].join('\n') + '\n', report: report.join('\n') + '\n', counts };
+  const list = ['[Adblock Plus 2.0]', ...unique].join('\n') + '\n';
+  return { list, report: report.join('\n') + '\n', counts };
 }

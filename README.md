@@ -4,7 +4,11 @@ Convert the [PersianBlocker](https://github.com/PersianBlocker/PersianBlocker) f
 
 ## AdBlock filter list
 
-Open [PersianBlocker-AdBlock.txt](PersianBlocker-AdBlock.txt), copy its contents, and paste them into AdBlock's custom filter list.
+To subscribe in the AdBlock desktop extension, open **Settings → Filter Lists → Custom Filter Lists**. Paste this raw URL into the URL field and click **Subscribe**.
+
+    https://raw.githubusercontent.com/MandemSec/PersianBlocker-AdBlock/master/PersianBlocker-AdBlock.txt
+
+AdBlock checks subscribed lists for updates automatically. Filters you pasted manually remain separate.
 
 Some upstream rules cannot be safely translated. See [conversion.tsv](conversion.tsv) for skipped and partial rules.
 
