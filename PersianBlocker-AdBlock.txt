@@ -1753,6 +1753,8 @@ nazriyab.app##.header-ex
 sheypoor.com##div:has(> a[href^="https://banners.sheypoor.com/banner/"])
 ||hadeseh.simra.cloud^
 ||adengine.telewebion.ir^
+||gateway.telewebion.ir/rahyab/api/v2/ads^
+||data.telewebion.ir/broker/api/v1/message^
 www.digikala.com##a[href^="https://tabdeal.org/"].w-full
 jobinja.ir##.c-forceToLogin__overlay
 jobinja.ir##.c-forceToLogin__message

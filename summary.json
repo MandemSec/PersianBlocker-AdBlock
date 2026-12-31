@@ -1,9 +1,9 @@
 {
   "repository": "PersianBlocker/PersianBlocker",
-  "revision": "32055e31da3021a679811f91517acf336b8dc2ee",
-  "network": 937,
+  "revision": "7eb02384f7b70cf2c9c40dff20112da0e5328ed2",
+  "network": 939,
   "cosmetic": 974,
-  "skipped": 783,
+  "skipped": 782,
   "partial": 62,
   "duplicates": 0
 }

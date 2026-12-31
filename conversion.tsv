@@ -779,24 +779,23 @@ PersianBlocker-Deprecated.txt:3961	extended selector or action	takvim.tj##a[name
 PersianBlocker-Deprecated.txt:3965	extended selector or action	benawa.com##.benawa_contentarea .benawa_treeads:upward(.benawa_contentarea)
 PersianBlockerAds.txt:85	redirect	||arvanvads.ir/*.mp4^$domain=football360.ir,redirect=noopmp4-1s
 PersianBlockerAds.txt:118	extended selector or action	pedal.ir,filmzi.com##div[class^="sc-"][spacing="[object Object]"]:has( > span:has-text(تبلیغات))
-PersianBlockerAds.txt:150	method	||data.telewebion.ir/broker/api/v1/message^$method=post
-PersianBlockerAds.txt:154	extended selector or action	www.digikala.com##article > .items-center .mr-auto > .mr-1 > svg[style$="fill: var(--color-ad);"] .text-neutral-500::after:style(content: ' 🚫 (تبلیغ) 🚫 ' !important; color: red !important; font-weight: bold !important;  font-size: large !important;)
-PersianBlockerAds.txt:156	extended selector or action	www.digikala.com##div[class^="product-list_ProductList__item__"][data-product-index] > .block > .h-full[data-testid="product-card"] > article > .items-center:has(> .ml-1 > img[src="/statics/img/svg/productCard/topBadge/PromotedIncredibleOffer.svg"])::after:style(content: ' 🚫 (تبلیغ) 🚫 ' !important; color: red !important; font-weight: bold !important;)
-PersianBlockerAds.txt:161	extended selector or action	jobinja.ir##body:style(cursor: unset !important;)
-PersianBlockerAds.txt:164	extended selector or action	jobinja.ir##.c-forceToLogin__content:style(filter: none !important; -webkit-filter: none !important; opacity:1 !important;)
-PersianBlockerAds.txt:190	extended selector or action	virgool.io##body[style="overflow: hidden;"]:style(overflow: auto !important;)
-PersianBlockerAds.txt:229	extended selector or action	soft98.ir,~forum.soft98.ir##img[src^="https://img.soft98.ir/"]:upward(1):style(clip-path: circle(0) !important;)
-PersianBlockerAds.txt:245	extended selector or action	yasdl.com##.top-ads-wrap:style(width: 0px !important; height: 0px !important;)
-PersianBlockerAds.txt:276	extended selector or action	alaatv.com##*:style(user-select: text !important; -webkit-user-select: text !important;)
-PersianBlockerAds.txt:320	scriptlet or HTML filtering	gold-team.org##+js(nano-sib)
-PersianBlockerAds.txt:363	scriptlet or HTML filtering	up.20script.ir##+js(nano-stb, tick)
-PersianBlockerAds.txt:399	scriptlet or HTML filtering	digiform.ir##+js(remove-attr, oncopy|oncut|onpaste, body, complete)
-PersianBlockerAds.txt:400	scriptlet or HTML filtering	digiform.ir##+js(aeld, /pageshow|focus|blur|visibilitychange|resume|freeze/, logStateChange)
-PersianBlockerAds.txt:401	extended selector or action	digiform.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
-PersianBlockerAds.txt:404	extended selector or action	app.epoll.pro##*:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
-PersianBlockerAds.txt:407	scriptlet or HTML filtering	hamkelasi.ir##+js(nano-sib, countdown)
-PersianBlockerAds.txt:431	important	||imasdk.googleapis.com/js/core/bridge*.html^$important,from=wisgoon.com
-PersianBlockerAds.txt:448	extended selector or action	mobileweb.bankmellat.ir##.noSelect:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; user-select: text !important;)
+PersianBlockerAds.txt:155	extended selector or action	www.digikala.com##article > .items-center .mr-auto > .mr-1 > svg[style$="fill: var(--color-ad);"] .text-neutral-500::after:style(content: ' 🚫 (تبلیغ) 🚫 ' !important; color: red !important; font-weight: bold !important;  font-size: large !important;)
+PersianBlockerAds.txt:157	extended selector or action	www.digikala.com##div[class^="product-list_ProductList__item__"][data-product-index] > .block > .h-full[data-testid="product-card"] > article > .items-center:has(> .ml-1 > img[src="/statics/img/svg/productCard/topBadge/PromotedIncredibleOffer.svg"])::after:style(content: ' 🚫 (تبلیغ) 🚫 ' !important; color: red !important; font-weight: bold !important;)
+PersianBlockerAds.txt:162	extended selector or action	jobinja.ir##body:style(cursor: unset !important;)
+PersianBlockerAds.txt:165	extended selector or action	jobinja.ir##.c-forceToLogin__content:style(filter: none !important; -webkit-filter: none !important; opacity:1 !important;)
+PersianBlockerAds.txt:191	extended selector or action	virgool.io##body[style="overflow: hidden;"]:style(overflow: auto !important;)
+PersianBlockerAds.txt:230	extended selector or action	soft98.ir,~forum.soft98.ir##img[src^="https://img.soft98.ir/"]:upward(1):style(clip-path: circle(0) !important;)
+PersianBlockerAds.txt:246	extended selector or action	yasdl.com##.top-ads-wrap:style(width: 0px !important; height: 0px !important;)
+PersianBlockerAds.txt:277	extended selector or action	alaatv.com##*:style(user-select: text !important; -webkit-user-select: text !important;)
+PersianBlockerAds.txt:321	scriptlet or HTML filtering	gold-team.org##+js(nano-sib)
+PersianBlockerAds.txt:364	scriptlet or HTML filtering	up.20script.ir##+js(nano-stb, tick)
+PersianBlockerAds.txt:400	scriptlet or HTML filtering	digiform.ir##+js(remove-attr, oncopy|oncut|onpaste, body, complete)
+PersianBlockerAds.txt:401	scriptlet or HTML filtering	digiform.ir##+js(aeld, /pageshow|focus|blur|visibilitychange|resume|freeze/, logStateChange)
+PersianBlockerAds.txt:402	extended selector or action	digiform.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlockerAds.txt:405	extended selector or action	app.epoll.pro##*:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlockerAds.txt:408	scriptlet or HTML filtering	hamkelasi.ir##+js(nano-sib, countdown)
+PersianBlockerAds.txt:432	important	||imasdk.googleapis.com/js/core/bridge*.html^$important,from=wisgoon.com
+PersianBlockerAds.txt:449	extended selector or action	mobileweb.bankmellat.ir##.noSelect:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; user-select: text !important;)
 PersianBlockerTrackers.txt:24	method	||trustseal.e-rasaneh.ir/Trustseal^$method=post
 PersianBlockerTrackers.txt:39	removeparam	$removeparam=torob_clid
 PersianBlockerTrackers.txt:45	removeparam	||dgka.me^$removeparam=promo_name
