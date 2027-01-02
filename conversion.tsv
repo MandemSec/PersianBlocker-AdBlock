@@ -789,13 +789,13 @@ PersianBlockerAds.txt:246	extended selector or action	yasdl.com##.top-ads-wrap:s
 PersianBlockerAds.txt:277	extended selector or action	alaatv.com##*:style(user-select: text !important; -webkit-user-select: text !important;)
 PersianBlockerAds.txt:321	scriptlet or HTML filtering	gold-team.org##+js(nano-sib)
 PersianBlockerAds.txt:364	scriptlet or HTML filtering	up.20script.ir##+js(nano-stb, tick)
-PersianBlockerAds.txt:400	scriptlet or HTML filtering	digiform.ir##+js(remove-attr, oncopy|oncut|onpaste, body, complete)
-PersianBlockerAds.txt:401	scriptlet or HTML filtering	digiform.ir##+js(aeld, /pageshow|focus|blur|visibilitychange|resume|freeze/, logStateChange)
-PersianBlockerAds.txt:402	extended selector or action	digiform.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
-PersianBlockerAds.txt:405	extended selector or action	app.epoll.pro##*:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
-PersianBlockerAds.txt:408	scriptlet or HTML filtering	hamkelasi.ir##+js(nano-sib, countdown)
-PersianBlockerAds.txt:432	important	||imasdk.googleapis.com/js/core/bridge*.html^$important,from=wisgoon.com
-PersianBlockerAds.txt:449	extended selector or action	mobileweb.bankmellat.ir##.noSelect:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; user-select: text !important;)
+PersianBlockerAds.txt:402	scriptlet or HTML filtering	digiform.ir##+js(remove-attr, oncopy|oncut|onpaste, body, complete)
+PersianBlockerAds.txt:403	scriptlet or HTML filtering	digiform.ir##+js(aeld, /pageshow|focus|blur|visibilitychange|resume|freeze/, logStateChange)
+PersianBlockerAds.txt:404	extended selector or action	digiform.ir##body:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlockerAds.txt:407	extended selector or action	app.epoll.pro##*:style(cursor: revert !important; -webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important;)
+PersianBlockerAds.txt:410	scriptlet or HTML filtering	hamkelasi.ir##+js(nano-sib, countdown)
+PersianBlockerAds.txt:434	important	||imasdk.googleapis.com/js/core/bridge*.html^$important,from=wisgoon.com
+PersianBlockerAds.txt:451	extended selector or action	mobileweb.bankmellat.ir##.noSelect:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; user-select: text !important;)
 PersianBlockerTrackers.txt:24	method	||trustseal.e-rasaneh.ir/Trustseal^$method=post
 PersianBlockerTrackers.txt:39	removeparam	$removeparam=torob_clid
 PersianBlockerTrackers.txt:45	removeparam	||dgka.me^$removeparam=promo_name
